@@ -1,0 +1,163 @@
+# Bug fixes / Correzioni
+
+[English](#english) · [Italiano](#italiano)
+
+---
+
+## English
+
+Zelda 3 HD has three independent buttons for fixes. You find them in the launcher under **Items > Bug fixes** and in the in-game options menu. They are all off by default. The `zelda3.ini` key is in brackets.
+
+### 1. Miscellaneous minor fixes (`MiscBugFixes`)
+
+Fixes for bugs of the original game that do not change how the game plays.
+
+**Link and movement**
+- Dash buffering: Link can no longer start a dash without holding the dash button, which let him float over pits.
+- Dash buffering while holding B and turbo-pressing the dash button no longer skips the slope check.
+- Walking on water: the "near a pit" state is reset when Link moves away from a hole.
+- Diagonal walls (slopes) push Link the right way when walking up or down along them.
+- The exploration glitch can no longer be armed by jumping off a dungeon ledge into a pit.
+- Quitting while jumping from a ledge and getting hit on a platform no longer lets Link walk under solid layers.
+- Using the Magic Mirror near a movable statue no longer lets Link pull thin air and break the camera.
+- Using the Magic Mirror on a conveyor belt or on ice no longer keeps Link's momentum (he no longer clips into the entrance wall).
+- The camera is no longer moved twice in the same frame (for example with a spin attack between bumpers).
+- Link can no longer change rooms through a door in the wrong game state.
+- The temporary bunny walks with the correct animation.
+
+**Items and magic**
+- Bombos, Ether and Quake are no longer cancelled by a spin attack at the same time, and potions are no longer interrupted.
+- Dying right after a medallion no longer locks the save menu.
+- Magic can no longer overflow above the maximum (Cane of Somaria bug).
+- Using the Cane of Somaria with two bombs and the boomerang out no longer refunds magic without spending it.
+- After the "no magic" message, switching to the mushroom or the Magic Powder no longer sprinkles powder by itself.
+- An Anti-Fairy draining magic while the Magic Cape is on no longer makes the magic go below zero.
+- Grabbing or pulling with the Magic Cape on drains magic as it should.
+- The boomerang comes back when Link has no item in hand.
+- The super bomb keeps the follower state correctly when it explodes (it can no longer come back after dying with a bottled fairy) and flashes its colours from the first frame.
+- Kiki's big bomb bug: the super bomb is defused when Kiki attacks.
+
+**Enemies and bosses**
+- Lanmolas in Misery Mire no longer glitch (the original code read the wrong memory bank).
+- The missing sound is played when Link is electrocuted by an enemy and when Giant Moldorm knocks him back.
+- An item hidden under a rock no longer stays hooked to the enemy that grabbed it with the hookshot.
+- Absorbable items (hearts, rupees…) are no longer collected twice in the same frame.
+
+**Palettes**
+- Dying as a permanent bunny restores Link's palette during the death animation.
+- The gloves get the right colour when the gear palettes are reloaded.
+- The shield has the right palette after a Pikit gives it back.
+
+**Dungeons, world and saves**
+- Entering a staircase exactly when a room tag triggers no longer spawns items in the wrong place.
+- Leaving Skull Woods while the Cane of Somaria block is on a door button no longer breaks the game state.
+- The mushroom is not picked up in the middle of a mirror warp.
+- The discovery chime plays when lifting the rock that hides the portal to the Ice Palace.
+- Saving and quitting during a mosaic effect (for example when a Buzz Blob shocks Link) no longer skips the location prompt.
+- The death counter in the save file only counts real deaths, not save and quit.
+- The music no longer restarts by mistake when you return to an area (music track check).
+
+### 2. Game changing bug fixes (`GameChangingBugFixes`)
+
+Fixes that change the game's behaviour.
+
+- In Misery Mire some Zoras are placed in shallow water and could never appear: now they appear after a short delay.
+- Cane of Somaria used too quickly: no new block is created while the old one is bursting or its shards are flying. If you keep Y held, the new block appears as soon as the shards disappear (based on Conn's "cane_somaria_fix" patch).
+
+### 3. GBA minor fixes (`GbaMinorFixes`)
+
+Small differences of the Game Boy Advance version.
+
+- The super bomb swells and shrinks while it follows Link and grows in its last second, as on GBA (before this was part of "Sword and items world interaction").
+- Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony.
+- A sound plays when a bomb or a Cane of Somaria block falls into a pit.
+- A sound plays when the save menu opens and closes.
+- The Great Fairy's harp chords play only the first time.
+- The item thrown into a Great Fairy's fountain floats up and down beside the fairy.
+- The maidens' messages are shown one page at a time: when you press the button the page is erased from left to right, one line after the other, and the next page starts from the first line. Works with both the classic and the modern dialogue text.
+- Slow text (for example the maidens' messages) speeds up when you press a button.
+- Eyegores instead of Goriyas in the Light World cave reached with the mirror from the ledge outside Turtle Rock.
+- The shovel is as fast as on GBA.
+- The spin attack also cuts the grass under Link.
+- Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes.
+- Kholdstare's shell palette fades completely.
+
+---
+
+## Italiano
+
+Zelda 3 HD ha tre bottoni separati per le correzioni. Si trovano nel launcher in **Oggetti > Correzioni** e nel menu delle opzioni del gioco. Sono tutti spenti all'inizio. Fra parentesi c'è la chiave di `zelda3.ini`.
+
+### 1. Correzioni minori varie (`MiscBugFixes`)
+
+Correzioni di errori del gioco originale che non cambiano il modo di giocare.
+
+**Link e movimento**
+- Scatto "bufferizzato": Link non può più partire in corsa senza tenere premuto il tasto della corsa (gli permetteva di volare sopra le buche).
+- Lo scatto tenendo B e premendo a ripetizione il tasto della corsa non salta più il controllo delle pendenze.
+- Camminare sull'acqua: lo stato "vicino a una buca" si azzera quando Link si allontana dalla buca.
+- I muri in diagonale spingono Link nel verso giusto quando ci cammina lungo.
+- Il glitch di esplorazione non si può più attivare saltando da una sporgenza del labirinto in una buca.
+- Uscire durante un salto da una sporgenza ed essere colpiti su una piattaforma non fa più passare Link sotto gli strati solidi.
+- Lo Specchio Magico vicino a una statua spostabile non permette più di tirare il vuoto e rompere la telecamera.
+- Lo Specchio Magico su un nastro trasportatore o sul ghiaccio non conserva più lo slancio (Link non entra più nel muro dell'ingresso).
+- La telecamera non si sposta più due volte nello stesso fotogramma (per esempio con l'attacco rotante fra i respingenti).
+- Link non può più cambiare stanza da una porta in uno stato sbagliato del gioco.
+- Il coniglio temporaneo cammina con l'animazione giusta.
+
+**Oggetti e magia**
+- Bombos, Etere e Terremoto non si annullano più con un attacco rotante nello stesso momento, e le pozioni non si interrompono più.
+- Morire subito dopo un medaglione non blocca più il menu di salvataggio.
+- La magia non può più superare il massimo (errore del Bastone di Somaria).
+- Il Bastone di Somaria con due bombe e il boomerang in volo non restituisce più la magia senza consumarla.
+- Dopo il messaggio "niente magia", passare al fungo o alla Polvere Magica non sparge più la polvere da sola.
+- Un Anti-Fata che toglie magia con il Mantello Magico addosso non fa più scendere la magia sotto zero.
+- Afferrare o tirare con il Mantello Magico addosso consuma la magia come deve.
+- Il boomerang torna indietro quando Link non ha oggetti in mano.
+- La super bomba gestisce bene lo stato del compagno quando esplode (non può più tornare dopo una morte con una fata in bottiglia) e lampeggia a colori fin dal primo fotogramma.
+- Errore della super bomba con Kiki: la bomba si disinnesca quando Kiki attacca.
+
+**Nemici e boss**
+- I Lanmola della Malapalude non danno più problemi (il codice originale leggeva il banco di memoria sbagliato).
+- Si sente il suono che mancava quando Link prende la scossa da un nemico e quando il Moldorm Gigante lo respinge.
+- Un oggetto nascosto sotto un sasso non resta più agganciato al nemico che l'ha preso col rampino.
+- Gli oggetti da raccogliere (cuori, rupie…) non vengono più presi due volte nello stesso fotogramma.
+
+**Palette**
+- Morire da coniglio permanente rimette la palette di Link durante l'animazione della morte.
+- I guanti hanno il colore giusto quando si ricaricano le palette dell'equipaggiamento.
+- Lo scudo ha la palette giusta quando un Pikit lo restituisce.
+
+**Labirinti, mondo e salvataggi**
+- Entrare su una scala proprio quando scatta l'evento della stanza non fa più comparire oggetti nel posto sbagliato.
+- Uscire dal Bosco d'Ossa con il blocco di Somaria su un interruttore della porta non rompe più lo stato del gioco.
+- Il fungo non si raccoglie a metà di un viaggio con lo Specchio.
+- Si sente il suono della scoperta sollevando la roccia che nasconde il portale verso il Palazzo del Ghiaccio.
+- Salvare e uscire durante un effetto a mosaico (per esempio la scossa di un Buzz Blob) non salta più la scelta del punto di partenza.
+- Il contatore delle morti nel salvataggio conta solo le morti vere, non "Salva ed esci".
+- La musica non riparte più per errore tornando in un'area (controllo del brano in corso).
+
+### 2. Correzioni maggiori (`GameChangingBugFixes`)
+
+Correzioni che cambiano il comportamento del gioco.
+
+- Nella Malapalude alcuni Zora sono messi in acqua bassa e non comparivano mai: ora compaiono dopo un breve ritardo.
+- Bastone di Somaria usato troppo in fretta: finché il vecchio blocco si spacca o le schegge volano non se ne crea uno nuovo. Se Y resta premuto, il blocco nuovo esce appena le schegge spariscono (dalla patch "cane_somaria_fix" di Conn).
+
+### 3. Correzioni minori GBA (`GbaMinorFixes`)
+
+Piccole differenze della versione Game Boy Advance.
+
+- La super bomba si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo, come su GBA (prima era dentro "Spada e oggetti interazione ambiente").
+- Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
+- Un suono quando una bomba o un blocco di Somaria cade in una buca.
+- Un suono quando il menu di salvataggio si apre e si chiude.
+- Gli accordi d'arpa della Grande Fata suonano solo la prima volta.
+- L'oggetto gettato nella fontana della Grande Fata galleggia su e giù accanto alla fata.
+- I messaggi delle fanciulle compaiono una pagina alla volta: premendo il tasto la pagina si cancella da sinistra a destra, una riga dopo l'altra, e la pagina dopo comincia dalla prima riga. Vale sia col testo classico sia con quello moderno.
+- Il testo lento (per esempio i messaggi delle fanciulle) accelera se si preme un tasto.
+- Eyegore al posto dei Goriya nella grotta del Mondo della Luce raggiunta con lo Specchio dalla sporgenza fuori dalla Rocca della Tartaruga.
+- La pala è veloce come su GBA.
+- L'attacco rotante taglia anche l'erba sotto Link.
+- Mothula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
+- La palette del guscio di Kholdstare si dissolve fino in fondo.
