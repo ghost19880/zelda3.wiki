@@ -78,6 +78,7 @@ Small differences of the Game Boy Advance version.
 - Slow text (for example the maidens' messages) speeds up when you press a button.
 - Eyegores instead of Goriyas in the Light World cave reached with the mirror from the ledge outside Turtle Rock.
 - The shovel is as fast as on GBA.
+- A small ruined bridge on the east bank of the river in the north-west of the Dark World, where you use the Hookshot.
 - The spin attack also cuts the grass under Link.
 - Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes.
 - Kholdstare's shell palette fades completely.
@@ -158,6 +159,7 @@ Piccole differenze della versione Game Boy Advance.
 - Il testo lento (per esempio i messaggi delle fanciulle) accelera se si preme un tasto.
 - Eyegore al posto dei Goriya nella grotta del Mondo della Luce raggiunta con lo Specchio dalla sporgenza fuori dalla Rocca della Tartaruga.
 - La pala è veloce come su GBA.
+- Un piccolo ponte in rovina sulla riva est del fiume nel nord-ovest del Mondo delle Tenebre, dove si usa il Rampino.
 - L'attacco rotante taglia anche l'erba sotto Link.
 - Mothula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
 - La palette del guscio di Kholdstare si dissolve fino in fondo.
