@@ -68,7 +68,7 @@ Fixes that change the game's behaviour.
 
 Small differences of the Game Boy Advance version.
 
-- The super bomb swells and shrinks while it follows Link and grows in its last second, as on GBA (before this was part of "Sword and items world interaction").
+- The super bomb swells and shrinks while it follows Link and grows in its last second, as on GBA.
 - Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony.
 - A sound plays when a bomb or a Cane of Somaria block falls into a pit.
 - A sound plays when the save menu opens and closes.
@@ -149,7 +149,7 @@ Correzioni che cambiano il comportamento del gioco.
 
 Piccole differenze della versione Game Boy Advance.
 
-- La super bomba si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo, come su GBA (prima era dentro "Spada e oggetti interazione ambiente").
+- La super bomba si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo, come su GBA.
 - Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
 - Un suono quando una bomba o un blocco di Somaria cade in una buca.
 - Un suono quando il menu di salvataggio si apre e si chiude.
