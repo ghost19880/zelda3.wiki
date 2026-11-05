@@ -64,7 +64,7 @@ Fixes that change the game's behaviour.
 - In Misery Mire some Zoras are placed in shallow water and could never appear: now they appear after a short delay.
 - Cane of Somaria used too quickly: no new block is created while the old one is bursting or its shards are flying. If you keep Y held, the new block appears as soon as the shards disappear (based on Conn's "cane_somaria_fix" patch).
 
-### 3. GBA minor fixes (`GbaMinorFixes`)
+### 3. Various GBA fixes (`GbaMinorFixes`)
 
 Small differences of the Game Boy Advance version.
 
@@ -82,6 +82,8 @@ Small differences of the Game Boy Advance version.
 - The spin attack also cuts the grass under Link.
 - Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes.
 - Kholdstare's shell palette fades completely.
+- In the intro story all soldiers carry the trident of the red soldier, whatever their colour, as in the GBA intro.
+- Misery Mire: the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has the dark green pattern of the GBA version, which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 
 ---
 
@@ -145,7 +147,7 @@ Correzioni che cambiano il comportamento del gioco.
 - Nella Malapalude alcuni Zora sono messi in acqua bassa e non comparivano mai: ora compaiono dopo un breve ritardo.
 - Bastone di Somaria usato troppo in fretta: finché il vecchio blocco si spacca o le schegge volano non se ne crea uno nuovo. Se Y resta premuto, il blocco nuovo esce appena le schegge spariscono (dalla patch "cane_somaria_fix" di Conn).
 
-### 3. Correzioni minori GBA (`GbaMinorFixes`)
+### 3. Correzioni varie GBA (`GbaMinorFixes`)
 
 Piccole differenze della versione Game Boy Advance.
 
@@ -163,3 +165,5 @@ Piccole differenze della versione Game Boy Advance.
 - L'attacco rotante taglia anche l'erba sotto Link.
 - Mothula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
 - La palette del guscio di Kholdstare si dissolve fino in fondo.
+- Nel racconto dell'intro tutti i soldati hanno il forcone del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
+- Palazzo della Palude Nebbiosa: il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha la trama verde scura della versione GBA, che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
