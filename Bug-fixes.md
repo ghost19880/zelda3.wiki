@@ -56,6 +56,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - Saving and quitting during a mosaic effect (for example when a Buzz Blob shocks Link) no longer skips the location prompt.
 - The death counter in the save file only counts real deaths, not save and quit.
 - The music no longer restarts by mistake when you return to an area (music track check).
+- Leaving the Haunted Grove with the Magic Mirror or a portal while the flute boy is playing stops his flute together with the music (it played on forever in the Dark World).
 
 ### 2. Game changing bug fixes (`GameChangingBugFixes`)
 
@@ -83,7 +84,7 @@ Small differences of the Game Boy Advance version.
 - Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes.
 - Kholdstare's shell palette fades completely.
 - In the intro story all soldiers carry the trident of the red soldier, whatever their colour, as in the GBA intro.
-- Misery Mire: the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has the dark green pattern of the GBA version, which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
+- Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 
 ---
 
@@ -139,6 +140,7 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Salvare e uscire durante un effetto a mosaico (per esempio la scossa di un Buzz Blob) non salta più la scelta del punto di partenza.
 - Il contatore delle morti nel salvataggio conta solo le morti vere, non "Salva ed esci".
 - La musica non riparte più per errore tornando in un'area (controllo del brano in corso).
+- Lasciando il Bosco Stregato con lo Specchio Magico o un portale mentre il ragazzo suona, la sua ocarina si ferma insieme alla musica (prima continuava all'infinito nel Mondo delle Tenebre).
 
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
@@ -166,4 +168,4 @@ Piccole differenze della versione Game Boy Advance.
 - Mothula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
 - La palette del guscio di Kholdstare si dissolve fino in fondo.
 - Nel racconto dell'intro tutti i soldati hanno il forcone del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
-- Palazzo della Palude Nebbiosa: il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha la trama verde scura della versione GBA, che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
+- Palazzo della Palude Nebbiosa: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
