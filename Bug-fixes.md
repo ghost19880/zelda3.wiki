@@ -57,6 +57,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The death counter in the save file only counts real deaths, not save and quit.
 - The music no longer restarts by mistake when you return to an area (music track check).
 - Leaving the Haunted Grove with the Magic Mirror or a portal while the flute boy is playing stops his flute together with the music (it played on forever in the Dark World).
+- The rings left behind by Mothula's beam keep their colors after the beam hits a wall (they turned bluish when a spike trap appeared in the beam's sprite slot before they faded).
 
 ### 2. Game changing bug fixes (`GameChangingBugFixes`)
 
@@ -141,6 +142,7 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Il contatore delle morti nel salvataggio conta solo le morti vere, non "Salva ed esci".
 - La musica non riparte più per errore tornando in un'area (controllo del brano in corso).
 - Lasciando il Bosco Stregato con lo Specchio Magico o un portale mentre il ragazzo suona, la sua ocarina si ferma insieme alla musica (prima continuava all'infinito nel Mondo delle Tenebre).
+- Gli anelli lasciati dal raggio di Mothula tengono i loro colori dopo che il raggio ha colpito il muro (diventavano azzurri se una punta compariva nel posto sprite del raggio prima che svanissero).
 
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
