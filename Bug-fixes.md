@@ -74,6 +74,7 @@ Small differences of the Game Boy Advance version.
 - Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony.
 - A sound plays when a bomb or a Cane of Somaria block falls into a pit.
 - A sound plays when the save menu opens and closes.
+- The Continue / Save and quit menu opened with Select closes with Select again, as Continue.
 - The Great Fairy's harp chords play only the first time.
 - The item thrown into a Great Fairy's fountain floats up and down beside the fairy.
 - The maidens' messages are shown one page at a time: when you press the button the page is erased from left to right, one line after the other, and the next page starts from the first line. Works with both the classic and the modern dialogue text.
@@ -159,6 +160,7 @@ Piccole differenze della versione Game Boy Advance.
 - Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
 - Un suono quando una bomba o un blocco di Somaria cade in una buca.
 - Un suono quando il menu di salvataggio si apre e si chiude.
+- Il menu Continua / Salva ed esci aperto con Select si chiude ripremendo Select, come Continua.
 - Gli accordi d'arpa della Grande Fata suonano solo la prima volta.
 - L'oggetto gettato nella fontana della Grande Fata galleggia su e giù accanto alla fata.
 - I messaggi delle fanciulle compaiono una pagina alla volta: premendo il tasto la pagina si cancella da sinistra a destra, una riga dopo l'altra, e la pagina dopo comincia dalla prima riga. Vale sia col testo classico sia con quello moderno.
