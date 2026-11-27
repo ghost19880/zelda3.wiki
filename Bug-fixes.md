@@ -73,8 +73,6 @@ Small differences of the Game Boy Advance version.
 - The super bomb swells and shrinks while it follows Link and grows in its last second, as on GBA.
 - Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony.
 - A sound plays when a bomb or a Cane of Somaria block falls into a pit.
-- A sound plays when the save menu opens and closes.
-- The Continue / Save and quit menu opened with Select closes with Select again, as Continue.
 - The Great Fairy's harp chords play only the first time.
 - The item thrown into a Great Fairy's fountain floats up and down beside the fairy.
 - The maidens' messages are shown one page at a time: when you press the button the page is erased from left to right, one line after the other, and the next page starts from the first line. Works with both the classic and the modern dialogue text.
@@ -87,6 +85,7 @@ Small differences of the Game Boy Advance version.
 - Kholdstare's shell palette fades completely.
 - In the intro story all soldiers carry the trident of the red soldier, whatever their colour, as in the GBA intro.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
+- Death Mountain: a bomb put or thrown on the sky around the plateaus (the clouds and the open sky) falls as into a pit; on the SNES it lay on the sky.
 
 ---
 
@@ -159,8 +158,6 @@ Piccole differenze della versione Game Boy Advance.
 - La super bomba si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo, come su GBA.
 - Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
 - Un suono quando una bomba o un blocco di Somaria cade in una buca.
-- Un suono quando il menu di salvataggio si apre e si chiude.
-- Il menu Continua / Salva ed esci aperto con Select si chiude ripremendo Select, come Continua.
 - Gli accordi d'arpa della Grande Fata suonano solo la prima volta.
 - L'oggetto gettato nella fontana della Grande Fata galleggia su e giù accanto alla fata.
 - I messaggi delle fanciulle compaiono una pagina alla volta: premendo il tasto la pagina si cancella da sinistra a destra, una riga dopo l'altra, e la pagina dopo comincia dalla prima riga. Vale sia col testo classico sia con quello moderno.
@@ -173,3 +170,4 @@ Piccole differenze della versione Game Boy Advance.
 - La palette del guscio di Kholdstare si dissolve fino in fondo.
 - Nel racconto dell'intro tutti i soldati hanno il forcone del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
 - Palazzo della Palude Nebbiosa: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
+- Monte della Morte: una bomba messa o lanciata sul cielo attorno agli altipiani (le nuvole e il cielo aperto) cade come in una buca; sullo SNES restava appoggiata sul cielo.
