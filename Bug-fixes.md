@@ -18,12 +18,21 @@ Fixes for bugs of the original game that do not change how the game plays.
 - Walking on water: the "near a pit" state is reset when Link moves away from a hole.
 - Diagonal walls (slopes) push Link the right way when walking up or down along them.
 - The exploration glitch can no longer be armed by jumping off a dungeon ledge into a pit.
+- The Magic Mirror used as Link starts hopping off a ledge stops him on the ledge: he no longer warps while hopping (in a dungeon he came back to the entrance with the exploration glitch armed; off a Dark World side ledge he came out in mid-air in the Light World, untouchable and drawn above everything).
 - Quitting while jumping from a ledge and getting hit on a platform no longer lets Link walk under solid layers.
 - Using the Magic Mirror near a movable statue no longer lets Link pull thin air and break the camera.
 - Using the Magic Mirror on a conveyor belt or on ice no longer keeps Link's momentum (he no longer clips into the entrance wall).
-- The camera is no longer moved twice in the same frame (for example with a spin attack between bumpers).
+- Quadrant glitch: the camera no longer loses track of which part of a big room Link is in (it stopped scrolling, showed the wrong part of the room or let Link walk off screen into other rooms):
+  - the camera is no longer moved twice in the same frame (for example with a spin attack between bumpers);
+  - crossing into another quadrant while pushed twice in the same frame (spin attack while bouncing off Moldorm, beetles or bumpers, on a conveyor belt or on a Cane of Somaria platform) counts once;
+  - if the room's quadrant still ends up wrong (for example moving diagonally across a quadrant line while hurt or casting a medallion in the Desert Palace), it is put back on Link's real position at once.
+- The flute bird no longer carries Link away still running with the Pegasus Boots (going down wooden stairs afterwards made him run very fast).
+- The returning boomerang heads straight back to Link even when he is far away (with Link more than 127 pixels away it went the wrong way: boomerang glitch).
 - Link can no longer change rooms through a door in the wrong game state.
 - The temporary bunny walks with the correct animation.
+- Hopping off a ledge into an entrance no longer freezes Link: he goes in once he lands (backdoor lockup, walking backwards off Spectacle Rock into the cave below).
+- The flute bird always puts Link down on the ground: taken while hopping into deep water he no longer swims on land.
+- Bounced back to the Dark World by the Magic Mirror (a wall at the Light World spot), Link keeps the spot where he used the mirror (Death Mountain descent: moving one pixel while bounced he came back one pixel further each time, until the Light World spot was free on the bridge; from there the portal let him out over the gap of the Dark World bridge and down into the Dark World before Agahnim).
 
 **Items and magic**
 - Bombos, Ether and Quake are no longer cancelled by a spin attack at the same time, and potions are no longer interrupted.
@@ -36,6 +45,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The boomerang comes back when Link has no item in hand.
 - The super bomb keeps the follower state correctly when it explodes (it can no longer come back after dying with a bottled fairy) and flashes its colours from the first frame.
 - Kiki's big bomb bug: the super bomb is defused when Kiki attacks.
+- What Link carries no longer vanishes when he jumps off a high ledge (invisible rock: he was left with his arms up and nothing to throw).
 
 **Enemies and bosses**
 - Lanmolas in Misery Mire no longer glitch (the original code read the wrong memory bank).
@@ -47,6 +57,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - Dying as a permanent bunny restores Link's palette during the death animation.
 - The gloves get the right colour when the gear palettes are reloaded.
 - The shield has the right palette after a Pikit gives it back.
+- An area without sprite colours of its own keeps those of its world: coming out of a Dark World palace the green soldiers of the Light World no longer turn gold, purple or orange (colour-changing soldiers).
 
 **Dungeons, world and saves**
 - Entering a staircase exactly when a room tag triggers no longer spawns items in the wrong place.
@@ -58,6 +69,9 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The music no longer restarts by mistake when you return to an area (music track check).
 - Leaving the Haunted Grove with the Magic Mirror or a portal while the flute boy is playing stops his flute together with the music (it played on forever in the Dark World).
 - The rings left behind by Mothula's beam keep their colors after the beam hits a wall (they turned bluish when a spike trap appeared in the beam's sprite slot before they faded).
+- Death Mountain: the sky around the plateaus (the clouds and the open sky) is a pit. Everything falls into it: Link, bombs, pots and rocks. Link comes back to the last ground he walked on and loses half a heart, as in the pits of the east of Death Mountain. On the SNES you could stand on the sky.
+- The world always matches the area Link comes out in. Dying in the Dark World before Agahnim (after the Death Mountain descent) no longer brings Link back there as Link with the Light World music, and walking on no longer mixes the two worlds (reality overlap, danger bunny); in a Dark World palace he starts again at its entrance still in the Dark World.
+- A bunny revived by a fairy on deep water stays a bunny (metamorphosis fairy: he came back as Link in the Dark World without the Moon Pearl).
 
 ### 2. Game changing bug fixes (`GameChangingBugFixes`)
 
@@ -85,7 +99,6 @@ Small differences of the Game Boy Advance version.
 - Kholdstare's shell palette fades completely.
 - In the intro story all soldiers carry the trident of the red soldier, whatever their colour, as in the GBA intro.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
-- Death Mountain: a bomb put or thrown on the sky around the plateaus (the clouds and the open sky) falls as into a pit; on the SNES it lay on the sky.
 
 ---
 
@@ -103,12 +116,21 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Camminare sull'acqua: lo stato "vicino a una buca" si azzera quando Link si allontana dalla buca.
 - I muri in diagonale spingono Link nel verso giusto quando ci cammina lungo.
 - Il glitch di esplorazione non si può più attivare saltando da una sporgenza del labirinto in una buca.
+- Lo Specchio Magico usato mentre Link comincia a saltare da una sporgenza lo ferma sulla sporgenza: non viaggia più a metà del salto (in un labirinto tornava all'ingresso col glitch di esplorazione pronto; da una sporgenza laterale del Mondo delle Tenebre arrivava a mezz'aria nel Mondo della Luce, intoccabile e disegnato sopra tutto).
 - Uscire durante un salto da una sporgenza ed essere colpiti su una piattaforma non fa più passare Link sotto gli strati solidi.
 - Lo Specchio Magico vicino a una statua spostabile non permette più di tirare il vuoto e rompere la telecamera.
 - Lo Specchio Magico su un nastro trasportatore o sul ghiaccio non conserva più lo slancio (Link non entra più nel muro dell'ingresso).
-- La telecamera non si sposta più due volte nello stesso fotogramma (per esempio con l'attacco rotante fra i respingenti).
+- Quadrant glitch: la telecamera non perde più di vista in quale parte di una stanza grande si trova Link (smetteva di scorrere, mostrava la parte sbagliata della stanza o lasciava Link uscire dallo schermo verso altre stanze):
+  - la telecamera non si sposta più due volte nello stesso fotogramma (per esempio con l'attacco rotante fra i respingenti);
+  - passare in un altro quadrante mentre Link viene spinto due volte nello stesso fotogramma (attacco rotante rimbalzando su Moldorm, sugli scarafaggi o sui respingenti, su un nastro trasportatore o su una piattaforma del Bastone di Somaria) conta una volta sola;
+  - se il quadrante della stanza risulta comunque sbagliato (per esempio muovendosi in diagonale sul confine fra due quadranti mentre si viene colpiti o si usa un medaglione nel Palazzo del Deserto), viene subito rimesso sulla posizione vera di Link.
+- L'uccello dell'Ocarina non porta più via Link mentre corre con gli Stivali di Pegaso (poi, scendendo dalle scale di legno, correva velocissimo).
+- Il boomerang torna dritto verso Link anche quando è lontano (con Link a più di 127 pixel sbagliava strada: glitch del boomerang).
 - Link non può più cambiare stanza da una porta in uno stato sbagliato del gioco.
 - Il coniglio temporaneo cammina con l'animazione giusta.
+- Saltare da una sporgenza dentro un ingresso non blocca più Link: entra appena atterra (scendendo all'indietro dalla Roccia degli Occhiali nella grotta di sotto restava immobile).
+- L'uccello dell'Ocarina posa sempre Link a terra: preso mentre saltava in acqua alta non nuota più sulla terraferma.
+- Rimandato nel Mondo delle Tenebre dallo Specchio Magico (un muro nel punto del Mondo della Luce), Link resta nel punto in cui aveva usato lo specchio (discesa dal Monte della Morte: muovendosi di un pixel mentre veniva rimandato indietro tornava ogni volta un pixel più in là, finché nel Mondo della Luce trovava posto sul ponte; da lì il portale lo faceva uscire sul vuoto del ponte del Mondo delle Tenebre e scendere nel Mondo delle Tenebre prima di Agahnim).
 
 **Oggetti e magia**
 - Bombos, Etere e Terremoto non si annullano più con un attacco rotante nello stesso momento, e le pozioni non si interrompono più.
@@ -121,6 +143,7 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Il boomerang torna indietro quando Link non ha oggetti in mano.
 - La super bomba gestisce bene lo stato del compagno quando esplode (non può più tornare dopo una morte con una fata in bottiglia) e lampeggia a colori fin dal primo fotogramma.
 - Errore della super bomba con Kiki: la bomba si disinnesca quando Kiki attacca.
+- Quello che Link porta in mano non sparisce più quando salta da una sporgenza alta (sasso invisibile: restava con le braccia alzate e niente da lanciare).
 
 **Nemici e boss**
 - I Lanmola della Malapalude non danno più problemi (il codice originale leggeva il banco di memoria sbagliato).
@@ -132,6 +155,7 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Morire da coniglio permanente rimette la palette di Link durante l'animazione della morte.
 - I guanti hanno il colore giusto quando si ricaricano le palette dell'equipaggiamento.
 - Lo scudo ha la palette giusta quando un Pikit lo restituisce.
+- Un'area senza colori propri per gli sprite tiene quelli del suo mondo: uscendo da un labirinto del Mondo delle Tenebre i soldati verdi del Mondo della Luce non diventano più dorati, viola o arancioni (soldati che cambiano colore).
 
 **Labirinti, mondo e salvataggi**
 - Entrare su una scala proprio quando scatta l'evento della stanza non fa più comparire oggetti nel posto sbagliato.
@@ -143,6 +167,9 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - La musica non riparte più per errore tornando in un'area (controllo del brano in corso).
 - Lasciando il Bosco Stregato con lo Specchio Magico o un portale mentre il ragazzo suona, la sua ocarina si ferma insieme alla musica (prima continuava all'infinito nel Mondo delle Tenebre).
 - Gli anelli lasciati dal raggio di Mothula tengono i loro colori dopo che il raggio ha colpito il muro (diventavano azzurri se una punta compariva nel posto sprite del raggio prima che svanissero).
+- Monte della Morte: il cielo attorno agli altipiani (le nuvole e il cielo aperto) è una buca. Tutto ci cade dentro: Link, bombe, vasi e rocce. Link torna sull'ultimo terreno su cui ha camminato e perde mezzo cuore, come nelle buche della parte est del Monte della Morte. Sullo SNES si poteva stare sul cielo.
+- Il mondo corrisponde sempre all'area in cui Link esce. Morire nel Mondo delle Tenebre prima di Agahnim (dopo la discesa dal Monte della Morte) non lo riporta più lì con l'aspetto di Link e la musica del Mondo della Luce, e camminando i due mondi non si mescolano più (sovrapposizione dei mondi, coniglio con la spada); in un labirinto del Mondo delle Tenebre ricomincia dall'ingresso, sempre nel Mondo delle Tenebre.
+- Un coniglio rianimato da una fata in acqua alta resta coniglio (fata della metamorfosi: tornava Link nel Mondo delle Tenebre senza la Perla Lunare).
 
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
@@ -170,4 +197,3 @@ Piccole differenze della versione Game Boy Advance.
 - La palette del guscio di Kholdstare si dissolve fino in fondo.
 - Nel racconto dell'intro tutti i soldati hanno il forcone del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
 - Palazzo della Palude Nebbiosa: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
-- Monte della Morte: una bomba messa o lanciata sul cielo attorno agli altipiani (le nuvole e il cielo aperto) cade come in una buca; sullo SNES restava appoggiata sul cielo.
