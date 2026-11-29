@@ -30,6 +30,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The returning boomerang heads straight back to Link even when he is far away (with Link more than 127 pixels away it went the wrong way: boomerang glitch).
 - Link can no longer change rooms through a door in the wrong game state.
 - The temporary bunny walks with the correct animation.
+- Walking into the arch of a spiral staircase, Link's head no longer shows over the arch: he goes behind its beam at once (before, only when the staircase started).
 - Hopping off a ledge into an entrance no longer freezes Link: he goes in once he lands (backdoor lockup, walking backwards off Spectacle Rock into the cave below).
 - The flute bird always puts Link down on the ground: taken while hopping into deep water he no longer swims on land.
 - Bounced back to the Dark World by the Magic Mirror (a wall at the Light World spot), Link keeps the spot where he used the mirror (Death Mountain descent: moving one pixel while bounced he came back one pixel further each time, until the Light World spot was free on the bridge; from there the portal let him out over the gap of the Dark World bridge and down into the Dark World before Agahnim).
@@ -42,13 +43,13 @@ Fixes for bugs of the original game that do not change how the game plays.
 - After the "no magic" message, switching to the mushroom or the Magic Powder no longer sprinkles powder by itself.
 - An Anti-Fairy draining magic while the Magic Cape is on no longer makes the magic go below zero.
 - Grabbing or pulling with the Magic Cape on drains magic as it should.
-- The boomerang comes back when Link has no item in hand.
+- If the boomerang throw is interrupted before it leaves (for example when Link is hit), the boomerang vanishes instead of flying off on its own.
 - The super bomb keeps the follower state correctly when it explodes (it can no longer come back after dying with a bottled fairy) and flashes its colours from the first frame.
 - Kiki's big bomb bug: the super bomb is defused when Kiki attacks.
 - What Link carries no longer vanishes when he jumps off a high ledge (invisible rock: he was left with his arms up and nothing to throw).
 
 **Enemies and bosses**
-- Lanmolas in Misery Mire no longer glitch (the original code read the wrong memory bank).
+- Swamolas in Misery Mire no longer glitch (the original code read the wrong memory bank).
 - The missing sound is played when Link is electrocuted by an enemy and when Giant Moldorm knocks him back.
 - An item hidden under a rock no longer stays hooked to the enemy that grabbed it with the hookshot.
 - Absorbable items (hearts, rupees…) are no longer collected twice in the same frame.
@@ -77,7 +78,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 
 Fixes that change the game's behaviour.
 
-- In Misery Mire some Zoras are placed in shallow water and could never appear: now they appear after a short delay.
+- In Misery Mire some Ku are placed in shallow water and could never appear: now they appear after a short delay.
 - Cane of Somaria used too quickly: no new block is created while the old one is bursting or its shards are flying. If you keep Y held, the new block appears as soon as the shards disappear (based on Conn's "cane_somaria_fix" patch).
 
 ### 3. Various GBA fixes (`GbaMinorFixes`)
@@ -97,14 +98,14 @@ Small differences of the Game Boy Advance version.
 - The spin attack also cuts the grass under Link.
 - Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes.
 - Kholdstare's shell palette fades completely.
-- In the intro story all soldiers carry the trident of the red soldier, whatever their colour, as in the GBA intro.
+- In the intro story all soldiers carry the spear of the red soldier, whatever their colour, as in the GBA intro.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 
 ---
 
 ## Italiano
 
-Zelda 3 HD ha tre bottoni separati per le correzioni. Si trovano nel launcher in **Oggetti > Correzioni** e nel menu delle opzioni del gioco. Sono tutti spenti all'inizio. Fra parentesi c'è la chiave di `zelda3.ini`.
+Zelda 3 HD ha tre bottoni separati per le correzioni. Si trovano nel launcher in **Strumenti > Correzioni** e nel menu delle opzioni del gioco. Sono tutti spenti all'inizio. Fra parentesi c'è la chiave di `zelda3.ini`.
 
 ### 1. Correzioni minori varie (`MiscBugFixes`)
 
@@ -122,33 +123,34 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Lo Specchio Magico su un nastro trasportatore o sul ghiaccio non conserva più lo slancio (Link non entra più nel muro dell'ingresso).
 - Quadrant glitch: la telecamera non perde più di vista in quale parte di una stanza grande si trova Link (smetteva di scorrere, mostrava la parte sbagliata della stanza o lasciava Link uscire dallo schermo verso altre stanze):
   - la telecamera non si sposta più due volte nello stesso fotogramma (per esempio con l'attacco rotante fra i respingenti);
-  - passare in un altro quadrante mentre Link viene spinto due volte nello stesso fotogramma (attacco rotante rimbalzando su Moldorm, sugli scarafaggi o sui respingenti, su un nastro trasportatore o su una piattaforma del Bastone di Somaria) conta una volta sola;
-  - se il quadrante della stanza risulta comunque sbagliato (per esempio muovendosi in diagonale sul confine fra due quadranti mentre si viene colpiti o si usa un medaglione nel Palazzo del Deserto), viene subito rimesso sulla posizione vera di Link.
-- L'uccello dell'Ocarina non porta più via Link mentre corre con gli Stivali di Pegaso (poi, scendendo dalle scale di legno, correva velocissimo).
+  - passare in un altro quadrante mentre Link viene spinto due volte nello stesso fotogramma (attacco rotante rimbalzando su Moldorm, sui Poon o sui respingenti, su un nastro trasportatore o su una piattaforma del Bastone di Somaria) conta una volta sola;
+  - se il quadrante della stanza risulta comunque sbagliato (per esempio muovendosi in diagonale sul confine fra due quadranti mentre si viene colpiti o si usa un medaglione nel Castello di Sabbia), viene subito rimesso sulla posizione vera di Link.
+- L'uccello dell'Ocarina non porta più via Link mentre corre con i Calzari di Pegaso (poi, scendendo dalle scale di legno, correva velocissimo).
 - Il boomerang torna dritto verso Link anche quando è lontano (con Link a più di 127 pixel sbagliava strada: glitch del boomerang).
 - Link non può più cambiare stanza da una porta in uno stato sbagliato del gioco.
 - Il coniglio temporaneo cammina con l'animazione giusta.
-- Saltare da una sporgenza dentro un ingresso non blocca più Link: entra appena atterra (scendendo all'indietro dalla Roccia degli Occhiali nella grotta di sotto restava immobile).
+- Entrando nell'arco di una scala a chiocciola, la testa di Link non si vede più sopra l'arco: passa subito dietro la trave (prima solo quando partiva la scala).
+- Saltare da una sporgenza dentro un ingresso non blocca più Link: entra appena atterra (scendendo all'indietro dalla Roccia Belvedere nella grotta di sotto restava immobile).
 - L'uccello dell'Ocarina posa sempre Link a terra: preso mentre saltava in acqua alta non nuota più sulla terraferma.
-- Rimandato nel Mondo delle Tenebre dallo Specchio Magico (un muro nel punto del Mondo della Luce), Link resta nel punto in cui aveva usato lo specchio (discesa dal Monte della Morte: muovendosi di un pixel mentre veniva rimandato indietro tornava ogni volta un pixel più in là, finché nel Mondo della Luce trovava posto sul ponte; da lì il portale lo faceva uscire sul vuoto del ponte del Mondo delle Tenebre e scendere nel Mondo delle Tenebre prima di Agahnim).
+- Rimandato nel Mondo delle Tenebre dallo Specchio Magico (un muro nel punto del Mondo della Luce), Link resta nel punto in cui aveva usato lo specchio (discesa dal Monte Morte: muovendosi di un pixel mentre veniva rimandato indietro tornava ogni volta un pixel più in là, finché nel Mondo della Luce trovava posto sul ponte; da lì il portale lo faceva uscire sul vuoto del ponte del Mondo delle Tenebre e scendere nel Mondo delle Tenebre prima di Agahnim).
 
-**Oggetti e magia**
-- Bombos, Etere e Terremoto non si annullano più con un attacco rotante nello stesso momento, e le pozioni non si interrompono più.
+**Strumenti e magia**
+- Il Medaglione della Fiamma, il Medaglione dell'Etere e il Medaglione Sisma non si annullano più con un attacco rotante nello stesso momento, e le pozioni non si interrompono più.
 - Morire subito dopo un medaglione non blocca più il menu di salvataggio.
 - La magia non può più superare il massimo (errore del Bastone di Somaria).
 - Il Bastone di Somaria con due bombe e il boomerang in volo non restituisce più la magia senza consumarla.
 - Dopo il messaggio "niente magia", passare al fungo o alla Polvere Magica non sparge più la polvere da sola.
 - Un Anti-Fata che toglie magia con il Mantello Magico addosso non fa più scendere la magia sotto zero.
 - Afferrare o tirare con il Mantello Magico addosso consuma la magia come deve.
-- Il boomerang torna indietro quando Link non ha oggetti in mano.
-- La super bomba gestisce bene lo stato del compagno quando esplode (non può più tornare dopo una morte con una fata in bottiglia) e lampeggia a colori fin dal primo fotogramma.
+- Se il lancio del boomerang viene interrotto prima che parta (per esempio quando Link viene colpito), il boomerang sparisce invece di partire da solo.
+- La super bomba gestisce bene lo stato del compagno quando esplode (non può più tornare dopo una morte con una fata in un'ampolla) e lampeggia a colori fin dal primo fotogramma.
 - Errore della super bomba con Kiki: la bomba si disinnesca quando Kiki attacca.
 - Quello che Link porta in mano non sparisce più quando salta da una sporgenza alta (sasso invisibile: restava con le braccia alzate e niente da lanciare).
 
 **Nemici e boss**
-- I Lanmola della Malapalude non danno più problemi (il codice originale leggeva il banco di memoria sbagliato).
+- I Moldarm della Malapalude non danno più problemi (il codice originale leggeva il banco di memoria sbagliato).
 - Si sente il suono che mancava quando Link prende la scossa da un nemico e quando il Moldorm Gigante lo respinge.
-- Un oggetto nascosto sotto un sasso non resta più agganciato al nemico che l'ha preso col rampino.
+- Un oggetto nascosto sotto un sasso non resta più agganciato al nemico che l'ha preso con l'Arpione.
 - Gli oggetti da raccogliere (cuori, rupie…) non vengono più presi due volte nello stesso fotogramma.
 
 **Palette**
@@ -161,21 +163,21 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Entrare su una scala proprio quando scatta l'evento della stanza non fa più comparire oggetti nel posto sbagliato.
 - Uscire dal Bosco d'Ossa con il blocco di Somaria su un interruttore della porta non rompe più lo stato del gioco.
 - Il fungo non si raccoglie a metà di un viaggio con lo Specchio.
-- Si sente il suono della scoperta sollevando la roccia che nasconde il portale verso il Palazzo del Ghiaccio.
+- Si sente il suono della scoperta sollevando la roccia che nasconde il portale verso il Forte Ghiaccio.
 - Salvare e uscire durante un effetto a mosaico (per esempio la scossa di un Buzz Blob) non salta più la scelta del punto di partenza.
 - Il contatore delle morti nel salvataggio conta solo le morti vere, non "Salva ed esci".
 - La musica non riparte più per errore tornando in un'area (controllo del brano in corso).
-- Lasciando il Bosco Stregato con lo Specchio Magico o un portale mentre il ragazzo suona, la sua ocarina si ferma insieme alla musica (prima continuava all'infinito nel Mondo delle Tenebre).
-- Gli anelli lasciati dal raggio di Mothula tengono i loro colori dopo che il raggio ha colpito il muro (diventavano azzurri se una punta compariva nel posto sprite del raggio prima che svanissero).
-- Monte della Morte: il cielo attorno agli altipiani (le nuvole e il cielo aperto) è una buca. Tutto ci cade dentro: Link, bombe, vasi e rocce. Link torna sull'ultimo terreno su cui ha camminato e perde mezzo cuore, come nelle buche della parte est del Monte della Morte. Sullo SNES si poteva stare sul cielo.
-- Il mondo corrisponde sempre all'area in cui Link esce. Morire nel Mondo delle Tenebre prima di Agahnim (dopo la discesa dal Monte della Morte) non lo riporta più lì con l'aspetto di Link e la musica del Mondo della Luce, e camminando i due mondi non si mescolano più (sovrapposizione dei mondi, coniglio con la spada); in un labirinto del Mondo delle Tenebre ricomincia dall'ingresso, sempre nel Mondo delle Tenebre.
+- Lasciando il Bosco Infestato con lo Specchio Magico o un portale mentre il ragazzo suona, la sua ocarina si ferma insieme alla musica (prima continuava all'infinito nel Mondo delle Tenebre).
+- Gli anelli lasciati dal raggio di Tarmantula tengono i loro colori dopo che il raggio ha colpito il muro (diventavano azzurri se una punta compariva nel posto sprite del raggio prima che svanissero).
+- Monte Morte: il cielo attorno agli altipiani (le nuvole e il cielo aperto) è una buca. Tutto ci cade dentro: Link, bombe, vasi e rocce. Link torna sull'ultimo terreno su cui ha camminato e perde mezzo cuore, come nelle buche della parte est del Monte Morte. Sullo SNES si poteva stare sul cielo.
+- Il mondo corrisponde sempre all'area in cui Link esce. Morire nel Mondo delle Tenebre prima di Agahnim (dopo la discesa dal Monte Morte) non lo riporta più lì con l'aspetto di Link e la musica del Mondo della Luce, e camminando i due mondi non si mescolano più (sovrapposizione dei mondi, coniglio con la spada); in un labirinto del Mondo delle Tenebre ricomincia dall'ingresso, sempre nel Mondo delle Tenebre.
 - Un coniglio rianimato da una fata in acqua alta resta coniglio (fata della metamorfosi: tornava Link nel Mondo delle Tenebre senza la Perla Lunare).
 
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
 Correzioni che cambiano il comportamento del gioco.
 
-- Nella Malapalude alcuni Zora sono messi in acqua bassa e non comparivano mai: ora compaiono dopo un breve ritardo.
+- Nella Malapalude alcuni Ku sono messi in acqua bassa e non comparivano mai: ora compaiono dopo un breve ritardo.
 - Bastone di Somaria usato troppo in fretta: finché il vecchio blocco si spacca o le schegge volano non se ne crea uno nuovo. Se Y resta premuto, il blocco nuovo esce appena le schegge spariscono (dalla patch "cane_somaria_fix" di Conn).
 
 ### 3. Correzioni varie GBA (`GbaMinorFixes`)
@@ -185,15 +187,15 @@ Piccole differenze della versione Game Boy Advance.
 - La super bomba si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo, come su GBA.
 - Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
 - Un suono quando una bomba o un blocco di Somaria cade in una buca.
-- Gli accordi d'arpa della Grande Fata suonano solo la prima volta.
-- L'oggetto gettato nella fontana della Grande Fata galleggia su e giù accanto alla fata.
+- Gli accordi d'arpa della Fata radiosa suonano solo la prima volta.
+- L'oggetto gettato nella fontana della Fata radiosa galleggia su e giù accanto alla fata.
 - I messaggi delle fanciulle compaiono una pagina alla volta: premendo il tasto la pagina si cancella da sinistra a destra, una riga dopo l'altra, e la pagina dopo comincia dalla prima riga. Vale sia col testo classico sia con quello moderno.
 - Il testo lento (per esempio i messaggi delle fanciulle) accelera se si preme un tasto.
-- Eyegore al posto dei Goriya nella grotta del Mondo della Luce raggiunta con lo Specchio dalla sporgenza fuori dalla Rocca della Tartaruga.
+- Statue di Igor al posto dei Goriya nella grotta del Mondo della Luce raggiunta con lo Specchio dalla sporgenza fuori dalla Rocca Tartaruga.
 - La pala è veloce come su GBA.
-- Un piccolo ponte in rovina sulla riva est del fiume nel nord-ovest del Mondo delle Tenebre, dove si usa il Rampino.
+- Un piccolo ponte in rovina sulla riva est del fiume nel nord-ovest del Mondo delle Tenebre, dove si usa l'Arpione.
 - L'attacco rotante taglia anche l'erba sotto Link.
-- Mothula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
-- La palette del guscio di Kholdstare si dissolve fino in fondo.
-- Nel racconto dell'intro tutti i soldati hanno il forcone del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
-- Palazzo della Palude Nebbiosa: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
+- Tarmantula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
+- La palette del guscio di Augenfrost si dissolve fino in fondo.
+- Nel racconto dell'intro tutti i soldati hanno la lancia del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
+- Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
