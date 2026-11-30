@@ -100,6 +100,7 @@ Small differences of the Game Boy Advance version.
 - Kholdstare's shell palette fades completely.
 - In the intro story all soldiers carry the spear of the red soldier, whatever their colour, as in the GBA intro.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
+- In dark rooms the Lantern light stays around Link until the torches light the room completely (three torches), as on GBA; on SNES it disappears with the first torch. It comes back as soon as a torch goes out. With one or two torches lit the room is darkened as on GBA (to half and to three quarters of its light) and the cone keeps the same tones it has in the dark.
 
 ---
 
@@ -199,3 +200,4 @@ Piccole differenze della versione Game Boy Advance.
 - La palette del guscio di Augenfrost si dissolve fino in fondo.
 - Nel racconto dell'intro tutti i soldati hanno la lancia del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
 - Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
+- Nelle stanze buie la luce della Lanterna resta attorno a Link finché le torce non illuminano del tutto la stanza (tre torce), come su GBA; sullo SNES sparisce con la prima torcia. Torna appena una torcia si spegne. Con una o due torce accese la stanza si scurisce come su GBA (a metà e a tre quarti della luce) e il cono tiene le stesse tonalità che ha al buio.
