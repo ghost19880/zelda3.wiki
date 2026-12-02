@@ -101,6 +101,9 @@ Small differences of the Game Boy Advance version.
 - In the intro story all soldiers carry the spear of the red soldier, whatever their colour, as in the GBA intro.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 - In dark rooms the Lantern light stays around Link until the torches light the room completely (three torches), as on GBA; on SNES it disappears with the first torch. It comes back as soon as a torch goes out. With one or two torches lit the room is darkened as on GBA (to half and to three quarters of its light) and the cone keeps the same tones it has in the dark.
+- In the Desert of Mystery the Geldmen (the sand creatures) come out of the sand as on GBA: every one that is down and to the right of Link, at any distance, comes out at once, so there are many more around Link; on SNES only the ones within three steps of Link come out.
+- Italian: in the quest history of the credits the dungeons have a red "L" before their number, as on GBA; without this fix they read "LIVELLO", as "LEVEL" on SNES.
+- In the credits the house on the mountains of the background is gone, as on GBA.
 
 ---
 
@@ -201,3 +204,6 @@ Piccole differenze della versione Game Boy Advance.
 - Nel racconto dell'intro tutti i soldati hanno la lancia del soldato rosso, di qualunque colore siano, come nell'intro del GBA.
 - Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come nella versione GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
 - Nelle stanze buie la luce della Lanterna resta attorno a Link finché le torce non illuminano del tutto la stanza (tre torce), come su GBA; sullo SNES sparisce con la prima torcia. Torna appena una torcia si spegne. Con una o due torce accese la stanza si scurisce come su GBA (a metà e a tre quarti della luce) e il cono tiene le stesse tonalità che ha al buio.
+- Nel Deserto del Mistero i Gheldman (le creature di sabbia) escono dalla sabbia come su GBA: escono subito tutti quelli che sono in basso a destra di Link, a qualunque distanza, quindi attorno a Link ce ne sono molti di più; sullo SNES escono solo quelli a tre passi da Link.
+- Italiano: nella storia dell'avventura dei titoli di coda i labirinti hanno una "L" rossa davanti al numero, come su GBA; senza questa correzione c'è "LIVELLO", come "LEVEL" sullo SNES.
+- Nei titoli di coda non c'è la casa sulle montagne dello sfondo, come su GBA.
