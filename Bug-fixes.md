@@ -1,4 +1,3 @@
-- Gioco della pala: finito il tempo, scendendo dalla sporgenza sotto il campo il gestore torna come all'inizio, come su GBA: si può rigiocare senza lasciare la zona. Sullo SNES dice solo di tornare più tardi finché Link non cambia schermata.
 # Bug fixes / Correzioni
 
 [English](#english) · [Italiano](#italiano)
@@ -103,11 +102,17 @@ Small differences of the Game Boy Advance version.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave like the GBA version (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 - In dark rooms the Lantern light stays around Link until the torches light the room completely (three torches), as on GBA; on SNES it disappears with the first torch. It comes back as soon as a torch goes out. With one or two torches lit the room is darkened as on GBA (to half and to three quarters of its light) and the cone keeps the same tones it has in the dark.
 - In the Desert of Mystery the Geldmen (the sand creatures) come out of the sand as on GBA: every one that is down and to the right of Link, at any distance, comes out at once, so there are many more around Link; on SNES only the ones within three steps of Link come out.
-- Italian: in the quest history of the credits the dungeons have a red "L" before their number, as on GBA; without this fix they read "LIVELLO", as "LEVEL" on SNES.
+- Italian and Spanish: in the quest history of the credits the dungeons have a red "L" (Italian) or "N" (Spanish) before their number, as on GBA; without this fix they read "LIVELLO" or "NIVEL", as "LEVEL" on SNES.
 - In the credits the house on the mountains of the background is gone, as on GBA.
+- In the ending scenes the captions are closer together vertically, as on GBA.
+- The two areas south of Kakariko Village (the one with the library and the one to its left) have the Light World music instead of the village one, as on GBA: the village music starts only in the village itself.
 - The item menu closes with Start and also with A and B, as the GBA item menu (on GBA it opens with Select and closes with Select, A or B). On the side arrow of the modern menu A still changes page.
 - Graveyard: inside the fence of the stairway closed by the hammer pegs, the ground above the two posts beside the pegs is a ledge, as on GBA: walking down Link hops over the post and out of the fence. On SNES the posts only block him.
 - Digging game: once the time is up, dropping from the ledge below the dig site puts the man back as at the start, as on GBA: the game can be played again without leaving the area. On SNES he only says to come back later until Link changes screen.
+- Goriyas keep copying Link's moves while he pushes against a wall, as on GBA; on SNES they stop.
+- Dashing into a tree, whatever falls out of it has its sound, as on GBA; on SNES the sound of the bump covered it.
+- Digging game: when a prize comes out of the ground only the prize sound plays, without the sound of the dig, as on GBA.
+- Agahnim's Tower: in the lower left part of a room there is only one red soldier, the one with the key, as on GBA.
 
 ---
 
@@ -210,7 +215,14 @@ Piccole differenze della versione Game Boy Advance.
 - Nelle stanze buie la luce della Lanterna resta attorno a Link finché le torce non illuminano del tutto la stanza (tre torce), come su GBA; sullo SNES sparisce con la prima torcia. Torna appena una torcia si spegne. Con una o due torce accese la stanza si scurisce come su GBA (a metà e a tre quarti della luce) e il cono tiene le stesse tonalità che ha al buio.
 - Nel Deserto del Mistero i Gheldman (le creature di sabbia) escono dalla sabbia come su GBA: escono subito tutti quelli che sono in basso a destra di Link, a qualunque distanza, quindi attorno a Link ce ne sono molti di più; sullo SNES escono solo quelli a tre passi da Link.
 - Gli alberi parlanti del Mondo delle Tenebre fanno come su GBA: prima parlano (si parla con loro con il tasto A) e solo dopo il loro primo messaggio respingono Link e sputano la bomba, poi si può parlare di nuovo con loro; quando Link è vicino muovono la bocca. Sullo SNES sputano la bomba appena Link li tocca e solo dopo si può parlare con loro.
-- Italiano: nella storia dell'avventura dei titoli di coda i labirinti hanno una "L" rossa davanti al numero, come su GBA; senza questa correzione c'è "LIVELLO", come "LEVEL" sullo SNES.
+- Italiano e spagnolo: nella storia dell'avventura dei titoli di coda i labirinti hanno una "L" (italiano) o una "N" (spagnolo) rossa davanti al numero, come su GBA; senza questa correzione c'è "LIVELLO" o "NIVEL", come "LEVEL" sullo SNES.
 - Nei titoli di coda non c'è la casa sulle montagne dello sfondo, come su GBA.
+- Nelle scene del finale le scritte sono più vicine in verticale, come su GBA.
+- Le due aree a sud del Villaggio Calbarico (quella della biblioteca e quella alla sua sinistra) hanno la musica del Mondo della Luce invece di quella del villaggio, come su GBA: la musica del villaggio parte solo nel villaggio vero e proprio.
 - Il menu degli oggetti si chiude con Start e anche con A e B, come il menu degli oggetti del GBA (sul GBA si apre con Select e si chiude con Select, A o B). Sulla freccia laterale del menu moderno A continua a cambiare pagina.
 - Cimitero: dentro il recinto della scala chiuso dai pioli, il terreno sopra i due paletti accanto ai pioli è una sporgenza, come su GBA: andando verso il basso Link salta oltre il paletto e fuori dal recinto. Sullo SNES i paletti lo bloccano e basta.
+- Gioco della pala: finito il tempo, scendendo dalla sporgenza sotto il campo il gestore torna come all'inizio, come su GBA: si può rigiocare senza lasciare la zona. Sullo SNES dice solo di tornare più tardi finché Link non cambia schermata.
+- I Goriya continuano a copiare i movimenti di Link anche mentre spinge contro un muro, come su GBA; sullo SNES si fermano.
+- Correndo contro un albero, quello che ne cade ha il suo suono, come su GBA; sullo SNES lo copriva il suono dell'urto.
+- Gioco della pala: quando dalla terra esce un premio si sente solo il suono del premio, senza quello della scavata, come su GBA.
+- Torre di Agahnim: nella parte in basso a sinistra di una stanza c'è un solo soldato rosso, quello con la chiave, come su GBA.
