@@ -105,7 +105,7 @@ Small differences of the Game Boy Advance version.
 - Italian and Spanish: in the quest history of the credits the dungeons have a red "L" (Italian) or "N" (Spanish) before their number, as on GBA; without this fix they read "LIVELLO" or "NIVEL", as "LEVEL" on SNES.
 - In the credits the house on the mountains of the background is gone, as on GBA.
 - In the ending scenes the captions are closer together vertically, as on GBA.
-- The two areas south of Kakariko Village (the one with the library and the one to its left) have the Light World music instead of the village one, as on GBA: the village music starts only in the village itself.
+- The areas next to Kakariko Village (the blacksmiths' one to its east, the one with the library and the one to its left to its south) have the Light World music instead of the village one, as on GBA: the village music starts only in the village itself.
 - The item menu closes with Start and also with A and B, as the GBA item menu (on GBA it opens with Select and closes with Select, A or B). On the side arrow of the modern menu A still changes page.
 - Graveyard: inside the fence of the stairway closed by the hammer pegs, the ground above the two posts beside the pegs is a ledge, as on GBA: walking down Link hops over the post and out of the fence. On SNES the posts only block him.
 - Digging game: once the time is up, dropping from the ledge below the dig site puts the man back as at the start, as on GBA: the game can be played again without leaving the area. On SNES he only says to come back later until Link changes screen.
@@ -218,7 +218,7 @@ Piccole differenze della versione Game Boy Advance.
 - Italiano e spagnolo: nella storia dell'avventura dei titoli di coda i labirinti hanno una "L" (italiano) o una "N" (spagnolo) rossa davanti al numero, come su GBA; senza questa correzione c'è "LIVELLO" o "NIVEL", come "LEVEL" sullo SNES.
 - Nei titoli di coda non c'è la casa sulle montagne dello sfondo, come su GBA.
 - Nelle scene del finale le scritte sono più vicine in verticale, come su GBA.
-- Le due aree a sud del Villaggio Calbarico (quella della biblioteca e quella alla sua sinistra) hanno la musica del Mondo della Luce invece di quella del villaggio, come su GBA: la musica del villaggio parte solo nel villaggio vero e proprio.
+- Le aree vicine al Villaggio Calbarico (quella dei fabbri a est, quella della biblioteca e quella alla sua sinistra a sud) hanno la musica del Mondo della Luce invece di quella del villaggio, come su GBA: la musica del villaggio parte solo nel villaggio vero e proprio.
 - Il menu degli oggetti si chiude con Start e anche con A e B, come il menu degli oggetti del GBA (sul GBA si apre con Select e si chiude con Select, A o B). Sulla freccia laterale del menu moderno A continua a cambiare pagina.
 - Cimitero: dentro il recinto della scala chiuso dai pioli, il terreno sopra i due paletti accanto ai pioli è una sporgenza, come su GBA: andando verso il basso Link salta oltre il paletto e fuori dal recinto. Sullo SNES i paletti lo bloccano e basta.
 - Gioco della pala: finito il tempo, scendendo dalla sporgenza sotto il campo il gestore torna come all'inizio, come su GBA: si può rigiocare senza lasciare la zona. Sullo SNES dice solo di tornare più tardi finché Link non cambia schermata.
