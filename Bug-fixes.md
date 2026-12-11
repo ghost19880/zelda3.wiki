@@ -108,6 +108,7 @@ Small differences of the Game Boy Advance version.
 - In the ending scenes the captions are closer together vertically.
 - The areas next to Kakariko Village (the blacksmiths' one to its east, the one with the library and the one to its left to its south) have the Light World music instead of the village one: the village music starts only in the village itself.
 - The item menu closes with Start and also with A and B (on GBA it opens with Select and closes with Select, A or B). On the side arrow of the modern menu A still changes page.
+- Continue / Save and quit menu: it has the GBA's own sounds when it opens and when its box closes (both remade from the GBA's notes), and the SNES sounds of those moments are off (the one as the choices appear and the confirming one). Select, the key that opens it, also takes the choice, as Start on GBA: on Continue it closes the menu. B goes back to the game whatever the choice.
 - The world map also closes with B. On the improved map zoomed in, where holding B scrolls faster, B closes it when released without having scrolled.
 - Graveyard: inside the fence of the stairway closed by the hammer pegs, the ground above the two posts beside the pegs is a ledge: walking down Link hops over the post and out of the fence. On SNES the posts only block him.
 - Digging game: once the time is up, dropping from the ledge below the dig site puts the man back as at the start: the game can be played again without leaving the area. On SNES he only says to come back later until Link changes screen.
@@ -115,6 +116,8 @@ Small differences of the Game Boy Advance version.
 - Dashing into a tree, whatever falls out of it has its sound; on SNES the sound of the bump covered it.
 - Digging game: when a prize comes out of the ground only the prize sound plays, without the sound of the dig.
 - Agahnim's Tower: in the lower left part of a room there is only one red soldier, the one with the key.
+- The item button, pressed in front of a sign or a chest, reads the sign or opens the chest instead of using the item. So Link as a bunny can open chests and read signs too; on SNES the bunny cannot.
+- The Stalfos that appear out of nowhere (for example in the Eastern Palace) cannot be hit by arrows, bombs and the other weapons before they appear; on SNES they could be defeated before showing up.
 
 ---
 
@@ -222,6 +225,7 @@ Piccole differenze della versione Game Boy Advance.
 - Nelle scene del finale le scritte sono più vicine in verticale.
 - Le aree vicine al Villaggio Calbarico (quella dei fabbri a est, quella della biblioteca e quella alla sua sinistra a sud) hanno la musica del Mondo della Luce invece di quella del villaggio: la musica del villaggio parte solo nel villaggio vero e proprio.
 - Il menu degli oggetti si chiude con Start e anche con A e B (sul GBA si apre con Select e si chiude con Select, A o B). Sulla freccia laterale del menu moderno A continua a cambiare pagina.
+- Menu Continua / Salva ed esci: ha i suoni propri del GBA quando si apre e quando il riquadro si chiude (rifatti dalle note del GBA), e i suoni SNES di quei momenti sono spenti (quello della comparsa delle scelte e quello di conferma). Select, il tasto che lo apre, conferma anche la scelta, come Start sul GBA: su Continua chiude il menu. B torna al gioco qualunque sia la scelta.
 - Anche la mappa del mondo si chiude con B. Sulla mappa migliorata ingrandita, dove B tenuto premuto la fa scorrere più veloce, B la chiude se lo si lascia senza averla fatta scorrere.
 - Cimitero: dentro il recinto della scala chiuso dai pioli, il terreno sopra i due paletti accanto ai pioli è una sporgenza: andando verso il basso Link salta oltre il paletto e fuori dal recinto. Sullo SNES i paletti lo bloccano e basta.
 - Gioco della pala: finito il tempo, scendendo dalla sporgenza sotto il campo il gestore torna come all'inizio: si può rigiocare senza lasciare la zona. Sullo SNES dice solo di tornare più tardi finché Link non cambia schermata.
@@ -229,3 +233,5 @@ Piccole differenze della versione Game Boy Advance.
 - Correndo contro un albero, quello che ne cade ha il suo suono; sullo SNES lo copriva il suono dell'urto.
 - Gioco della pala: quando dalla terra esce un premio si sente solo il suono del premio, senza quello della scavata.
 - Torre di Agahnim: nella parte in basso a sinistra di una stanza c'è un solo soldato rosso, quello con la chiave.
+- Il tasto degli oggetti, premuto davanti a un cartello o a un forziere, legge il cartello o apre il forziere invece di usare l'oggetto. Così anche Link trasformato in coniglio può aprire i forzieri e leggere i cartelli; sullo SNES il coniglio non può.
+- Gli Stalfos che compaiono dal nulla (per esempio nel Palazzo dell'Est) non si possono colpire con frecce, bombe e le altre armi prima che compaiano; sullo SNES si potevano sconfiggere prima che si vedessero.
