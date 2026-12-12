@@ -53,14 +53,14 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The missing sound is played when Link is electrocuted by an enemy and when Giant Moldorm knocks him back.
 - An item hidden under a rock no longer stays hooked to the enemy that grabbed it with the hookshot.
 - Absorbable items (hearts, rupees…) are no longer collected twice in the same frame.
-- The fireballs of the red Goriyas, the Lynels and the Zazaks burst as soon as they reach a wall, instead of sinking halfway into it. As on GBA.
+- The fireballs of the red Goriyas, the Lynels and the Zazaks burst as soon as they reach a wall, instead of sinking halfway into it.
 
 **Palettes**
 - Dying as a permanent bunny restores Link's palette during the death animation.
 - The gloves get the right colour when the gear palettes are reloaded.
 - The shield has the right palette after a Pikit gives it back.
 - An area without sprite colours of its own keeps those of its world: coming out of a Dark World palace the green soldiers of the Light World no longer turn gold, purple or orange (colour-changing soldiers).
-- Kholdstare's shell palette fades completely. As on GBA.
+- Kholdstare's shell palette fades completely.
 
 **Dungeons, world and saves**
 - Entering a staircase exactly when a room tag triggers no longer spawns items in the wrong place.
@@ -74,10 +74,10 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The rings left behind by Mothula's beam keep their colors after the beam hits a wall (they turned bluish when a spike trap appeared in the beam's sprite slot before they faded).
 - The world always matches the area Link comes out in. Dying in the Dark World before Agahnim (after the Death Mountain descent) no longer brings Link back there as Link with the Light World music, and walking on no longer mixes the two worlds (reality overlap, danger bunny); in a Dark World palace he starts again at its entrance still in the Dark World.
 - A bunny revived by a fairy on deep water stays a bunny (metamorphosis fairy: he came back as Link in the Dark World without the Moon Pearl).
-- Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony. As on GBA.
-- Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave as on GBA (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
-- Dashing into a tree, whatever falls out of it has its sound; on SNES the sound of the bump covered it. As on GBA.
-- Digging game: when a prize comes out of the ground only the prize sound plays, without the sound of the dig. As on GBA.
+- Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony.
+- Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
+- Dashing into a tree, whatever falls out of it has its sound; on SNES the sound of the bump covered it.
+- Digging game: when a prize comes out of the ground only the prize sound plays, without the sound of the dig.
 
 ### 2. Game changing bug fixes (`GameChangingBugFixes`)
 
@@ -85,8 +85,8 @@ Fixes that change the game's behaviour. Inside the Palace of the Four Swords the
 
 - In Misery Mire some Ku are placed in shallow water and could never appear: now they appear after a short delay.
 - Cane of Somaria used too quickly: no new block is created while the old one is bursting or its shards are flying. If you keep Y held, the new block appears as soon as the shards disappear (based on Conn's "cane_somaria_fix" patch).
-- Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes. As on GBA.
-- The Stalfos that appear out of nowhere (for example in the Eastern Palace) cannot be hit by arrows, bombs and the other weapons before they appear; on SNES they could be defeated before showing up. As on GBA.
+- Mothula can be damaged by the Golden Sword and by the Tempered Sword spin attack, and takes the correct damage on spikes.
+- The Stalfos that appear out of nowhere (for example in the Eastern Palace) cannot be hit by arrows, bombs and the other weapons before they appear; on SNES they could be defeated before showing up.
 - Death Mountain: the sky around the plateaus (the clouds and the open sky) is a pit. Everything falls into it: Link, bombs, pots and rocks. Link comes back to the last ground he walked on and loses half a heart, as in the pits of the east of Death Mountain. On the SNES you could stand on the sky.
 
 ### 3. Various GBA fixes (`GbaMinorFixes`)
@@ -171,14 +171,14 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Si sente il suono che mancava quando Link prende la scossa da un nemico e quando il Moldorm Gigante lo respinge.
 - Un oggetto nascosto sotto un sasso non resta più agganciato al nemico che l'ha preso con l'Arpione.
 - Gli oggetti da raccogliere (cuori, rupie…) non vengono più presi due volte nello stesso fotogramma.
-- Le palle di fuoco dei Goriya rossi, dei Lynel e degli Zazak esplodono appena toccano un muro, invece di entrarci per metà. Come su GBA.
+- Le palle di fuoco dei Goriya rossi, dei Lynel e degli Zazak esplodono appena toccano un muro, invece di entrarci per metà.
 
 **Palette**
 - Morire da coniglio permanente rimette la palette di Link durante l'animazione della morte.
 - I guanti hanno il colore giusto quando si ricaricano le palette dell'equipaggiamento.
 - Lo scudo ha la palette giusta quando un Pikit lo restituisce.
 - Un'area senza colori propri per gli sprite tiene quelli del suo mondo: uscendo da un labirinto del Mondo delle Tenebre i soldati verdi del Mondo della Luce non diventano più dorati, viola o arancioni (soldati che cambiano colore).
-- La palette del guscio di Augenfrost si dissolve fino in fondo. Come su GBA.
+- La palette del guscio di Augenfrost si dissolve fino in fondo.
 
 **Labirinti, mondo e salvataggi**
 - Entrare su una scala proprio quando scatta l'evento della stanza non fa più comparire oggetti nel posto sbagliato.
@@ -192,10 +192,10 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Gli anelli lasciati dal raggio di Tarmantula tengono i loro colori dopo che il raggio ha colpito il muro (diventavano azzurri se una punta compariva nel posto sprite del raggio prima che svanissero).
 - Il mondo corrisponde sempre all'area in cui Link esce. Morire nel Mondo delle Tenebre prima di Agahnim (dopo la discesa dal Monte Morte) non lo riporta più lì con l'aspetto di Link e la musica del Mondo della Luce, e camminando i due mondi non si mescolano più (sovrapposizione dei mondi, coniglio con la spada); in un labirinto del Mondo delle Tenebre ricomincia dall'ingresso, sempre nel Mondo delle Tenebre.
 - Un coniglio rianimato da una fata in acqua alta resta coniglio (fata della metamorfosi: tornava Link nel Mondo delle Tenebre senza la Perla Lunare).
-- Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone. Come su GBA.
-- Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura come su GBA (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
-- Correndo contro un albero, quello che ne cade ha il suo suono; sullo SNES lo copriva il suono dell'urto. Come su GBA.
-- Gioco della pala: quando dalla terra esce un premio si sente solo il suono del premio, senza quello della scavata. Come su GBA.
+- Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
+- Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
+- Correndo contro un albero, quello che ne cade ha il suo suono; sullo SNES lo copriva il suono dell'urto.
+- Gioco della pala: quando dalla terra esce un premio si sente solo il suono del premio, senza quello della scavata.
 
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
@@ -203,8 +203,8 @@ Correzioni che cambiano il comportamento del gioco. Dentro il Palazzo Quadrispad
 
 - Nella Malapalude alcuni Ku sono messi in acqua bassa e non comparivano mai: ora compaiono dopo un breve ritardo.
 - Bastone di Somaria usato troppo in fretta: finché il vecchio blocco si spacca o le schegge volano non se ne crea uno nuovo. Se Y resta premuto, il blocco nuovo esce appena le schegge spariscono (dalla patch "cane_somaria_fix" di Conn).
-- Tarmantula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte. Come su GBA.
-- Gli Stalfos che compaiono dal nulla (per esempio nel Palazzo dell'Est) non si possono colpire con frecce, bombe e le altre armi prima che compaiano; sullo SNES si potevano sconfiggere prima che si vedessero. Come su GBA.
+- Tarmantula prende danno dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno giusto sulle punte.
+- Gli Stalfos che compaiono dal nulla (per esempio nel Palazzo dell'Est) non si possono colpire con frecce, bombe e le altre armi prima che compaiano; sullo SNES si potevano sconfiggere prima che si vedessero.
 - Monte Morte: il cielo attorno agli altipiani (le nuvole e il cielo aperto) è una buca. Tutto ci cade dentro: Link, bombe, vasi e rocce. Link torna sull'ultimo terreno su cui ha camminato e perde mezzo cuore, come nelle buche della parte est del Monte Morte. Sullo SNES si poteva stare sul cielo.
 
 ### 3. Correzioni varie GBA (`GbaMinorFixes`)
