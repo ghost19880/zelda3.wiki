@@ -46,6 +46,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - If the boomerang throw is interrupted before it leaves (for example when Link is hit), the boomerang vanishes instead of flying off on its own.
 - The super bomb keeps the follower state correctly when it explodes (it can no longer come back after dying with a bottled fairy) and flashes its colours from the first frame.
 - Kiki's big bomb bug: the super bomb is defused when Kiki attacks.
+- The explosion of the super bomb is drawn whole: each of its nine blasts uses its own sprite places, so they are no longer cut in pieces by Link and the enemies and Link no longer shows over them (the game counted the places of the blasts before twice and ran over the others).
 - What Link carries no longer vanishes when he jumps off a high ledge (invisible rock: he was left with his arms up and nothing to throw).
 
 **Enemies and bosses**
@@ -119,6 +120,8 @@ Small differences of the Game Boy Advance version.
 - Goriyas keep copying Link's moves while he pushes against a wall (on SNES they stop), and stop for a moment when Link's sword bounces off a hit.
 - Agahnim's Tower: in the lower left part of a room there is only one red soldier, the one with the key.
 - The item button, pressed in front of a sign or a chest, reads the sign or opens the chest instead of using the item. So Link as a bunny can open chests and read signs too; on SNES the bunny cannot.
+- The Magic Cape comes off when the magic is used up also while Link lifts or carries something; on SNES it stayed on with no magic in that case.
+- With the Magic Cape on or the sparks of the Cane of Byrna around Link, hitting Agahnim's magic barrier with the sword gives no shock: on SNES it did, although they protect Link from all damage.
 
 ---
 
@@ -164,6 +167,7 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Se il lancio del boomerang viene interrotto prima che parta (per esempio quando Link viene colpito), il boomerang sparisce invece di partire da solo.
 - La super bomba gestisce bene lo stato del compagno quando esplode (non può più tornare dopo una morte con una fata in un'ampolla) e lampeggia a colori fin dal primo fotogramma.
 - Errore della super bomba con Kiki: la bomba si disinnesca quando Kiki attacca.
+- L'esplosione della super bomba si vede intera: ognuno dei nove scoppi usa i suoi posti degli sprite, così Link e i nemici non la tagliano più a pezzi e Link non compare più sopra di essa (il gioco contava due volte i posti degli scoppi precedenti e finiva sopra gli altri).
 - Quello che Link porta in mano non sparisce più quando salta da una sporgenza alta (sasso invisibile: restava con le braccia alzate e niente da lanciare).
 
 **Nemici e boss**
@@ -237,3 +241,5 @@ Piccole differenze della versione Game Boy Advance.
 - I Goriya continuano a copiare i movimenti di Link anche mentre spinge contro un muro (sullo SNES si fermano) e si fermano un attimo quando la spada di Link rimbalza dopo un colpo.
 - Torre di Agahnim: nella parte in basso a sinistra di una stanza c'è un solo soldato rosso, quello con la chiave.
 - Il tasto degli oggetti, premuto davanti a un cartello o a un forziere, legge il cartello o apre il forziere invece di usare l'oggetto. Così anche Link trasformato in coniglio può aprire i forzieri e leggere i cartelli; sullo SNES il coniglio non può.
+- Il Mantello Magico si toglie quando la magia è finita anche mentre Link solleva o porta qualcosa; sullo SNES in quel caso restava addosso senza magia.
+- Con il Mantello Magico addosso o le scintille del Bastone di Byrna attorno a Link, colpire con la spada la barriera magica di Agahnim non dà la scossa: sullo SNES la dava, anche se proteggono Link da ogni danno.
