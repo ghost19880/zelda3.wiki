@@ -79,6 +79,7 @@ Fixes for bugs of the original game that do not change how the game plays.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 - Dashing into a tree, whatever falls out of it has its sound; on SNES the sound of the bump covered it.
 - Digging game: when a prize comes out of the ground only the prize sound plays, without the sound of the dig.
+- Agahnim at the top of Ganon's Tower: one of his copies no longer takes wrong colours while it turns from shadow to Agahnim and back (on SNES the room's sprite palette took the place of Agahnim's colours that the fade is based on).
 
 ### 2. Game changing bug fixes (`GameChangingBugFixes`)
 
@@ -200,6 +201,7 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
 - Correndo contro un albero, quello che ne cade ha il suo suono; sullo SNES lo copriva il suono dell'urto.
 - Gioco della pala: quando dalla terra esce un premio si sente solo il suono del premio, senza quello della scavata.
+- Agahnim in cima alla Torre di Ganon: una delle sue copie non prende più colori sbagliati mentre passa da ombra ad Agahnim e viceversa (sullo SNES la palette degli sprite della stanza prendeva il posto dei colori di Agahnim su cui si basa la dissolvenza).
 
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
