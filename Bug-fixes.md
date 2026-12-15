@@ -75,6 +75,9 @@ Fixes for bugs of the original game that do not change how the game plays.
 - The rings left behind by Mothula's beam keep their colors after the beam hits a wall (they turned bluish when a spike trap appeared in the beam's sprite slot before they faded).
 - The world always matches the area Link comes out in. Dying in the Dark World before Agahnim (after the Death Mountain descent) no longer brings Link back there as Link with the Light World music, and walking on no longer mixes the two worlds (reality overlap, danger bunny); in a Dark World palace he starts again at its entrance still in the Dark World.
 - A bunny revived by a fairy on deep water stays a bunny (metamorphosis fairy: he came back as Link in the Dark World without the Moon Pearl).
+- Without the Moon Pearl, a bunny falling down a hole in the Dark World lands as a real bunny (he kept the looks but got the sword and the items back).
+- Link without the flippers, or as a bunny, can no longer be hit between falling in deep water and being taken back to land.
+- Ganon is there as soon as his room lights up after the fall (he was missing for one frame).
 - Ganon's Tower stairs: Link no longer seems to skip part of the stairs under the balcony.
 - Misery Mire: in the rooms where the pits lead to a room below, the void under the pits and under the floor grating is no longer black (a bug of the SNES version) but has a dark green weave (the game's own, from the void of a room in Ganon's Tower, with its bars cut in two), which scrolls at half the speed of the camera. With the "Room below in pits" graphics option on, the room below is seen in all the void, through the pits and the grating.
 - Dashing into a tree, whatever falls out of it has its sound; on SNES the sound of the bump covered it.
@@ -197,6 +200,9 @@ Correzioni di errori del gioco originale che non cambiano il modo di giocare.
 - Gli anelli lasciati dal raggio di Tarmantula tengono i loro colori dopo che il raggio ha colpito il muro (diventavano azzurri se una punta compariva nel posto sprite del raggio prima che svanissero).
 - Il mondo corrisponde sempre all'area in cui Link esce. Morire nel Mondo delle Tenebre prima di Agahnim (dopo la discesa dal Monte Morte) non lo riporta più lì con l'aspetto di Link e la musica del Mondo della Luce, e camminando i due mondi non si mescolano più (sovrapposizione dei mondi, coniglio con la spada); in un labirinto del Mondo delle Tenebre ricomincia dall'ingresso, sempre nel Mondo delle Tenebre.
 - Un coniglio rianimato da una fata in acqua alta resta coniglio (fata della metamorfosi: tornava Link nel Mondo delle Tenebre senza la Perla Lunare).
+- Senza la Perla Lunare, un coniglio che cade in una buca del Mondo delle Tenebre atterra da vero coniglio (l'aspetto restava, ma tornavano la spada e gli oggetti).
+- Senza le pinne, o da coniglio, Link non può più essere colpito fra la caduta in acqua alta e il ritorno a terra.
+- Ganon c'è già quando la sua stanza si illumina dopo la caduta (mancava per un fotogramma).
 - Scale della Torre di Ganon: Link non sembra più saltare un pezzo di scale sotto il balcone.
 - Malapalude: nelle stanze in cui le buche portano a una stanza di sotto, il vuoto sotto le buche e sotto la grata del pavimento non è più nero (un errore della versione SNES) ma ha una trama verde scura (quella del gioco stesso, dal vuoto di una stanza della Torre di Ganon, con le barre tagliate in due), che scorre a metà velocità della telecamera. Con l'opzione grafica "Stanza sotto le buche" accesa la stanza di sotto si vede in tutto il vuoto, dalle buche e dalla grata.
 - Correndo contro un albero, quello che ne cade ha il suo suono; sullo SNES lo copriva il suono dell'urto.
