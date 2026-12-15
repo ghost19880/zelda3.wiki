@@ -85,6 +85,9 @@ They fix bugs of the original game without changing how it plays.
 - When saving and quitting during a mosaic effect, for example the shock of a Buzz Blob, the game skipped the choice of the starting point. Now the choice always appears.
 - The death counter also went up with "Save and quit". Now it only counts real deaths.
 
+**Ending**
+- In the ending scenes, the title of the lost old man was higher than the others. Now it is at the same height.
+
 ### 2. Game changing bug fixes (`GameChangingBugFixes`)
 
 They change how the game behaves. Inside the Palace of the Four Swords they are always on and the button is locked on. As soon as Link comes out, the player's choice is restored.
@@ -136,7 +139,6 @@ They add small details and conveniences.
 **Intro and ending**
 - In the opening story, the soldiers had swords. Now they all have the red soldier's spear, whatever their colour.
 - In the ending scenes, the lines of the captions are now closer together.
-- In the ending scenes, the title of the lost old man was higher than the others. Now it is at the same height, even with the button off.
 - In the credits, there was a house on the mountains in the background. Now it is gone.
 - In the quest history of the credits and in the captions of the ending of the Palace of the Four Swords, the whole word for "level" was written before the dungeon numbers. Now there is its short form: "L" in Italian and German, "N" in Spanish and "NIV" in French. In English it stays "LEVEL".
 
@@ -223,6 +225,9 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - Salvando e uscendo durante un effetto a mosaico, per esempio la scossa di un Buzz Blob, il gioco saltava la scelta del punto di partenza. Ora la scelta compare sempre.
 - Il contatore delle morti aumentava anche con "Salva ed esci". Ora conta solo le morti vere.
 
+**Finale**
+- Nelle scene del finale, il titolo del vecchio perduto era più in alto degli altri. Ora è alla stessa altezza.
+
 ### 2. Correzioni maggiori (`GameChangingBugFixes`)
 
 Cambiano il comportamento del gioco. Nel Palazzo Quadrispada sono sempre attive e il bottone è bloccato su attivo. Appena Link esce, torna la scelta del giocatore.
@@ -274,6 +279,5 @@ Aggiungono piccoli dettagli e comodità.
 **Introduzione e finale**
 - Nel racconto iniziale, i soldati avevano le spade. Ora hanno tutti la lancia del soldato rosso, di qualunque colore siano.
 - Nelle scene del finale, le righe delle scritte ora sono più vicine fra loro.
-- Nelle scene del finale, il titolo del vecchio perduto era più in alto degli altri. Ora è alla stessa altezza, anche con il bottone spento.
 - Nei titoli di coda, c'era una casa sulle montagne dello sfondo. Ora non c'è più.
 - Nella storia dell'avventura dei titoli di coda e nelle scritte del finale del Palazzo Quadrispada, davanti al numero dei labirinti c'era scritto "LIVELLO". Ora c'è una "L". Lo stesso vale per le altre lingue: "L" in tedesco, "N" in spagnolo e "NIV" in francese. In inglese resta "LEVEL".
