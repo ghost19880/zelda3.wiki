@@ -31,6 +31,7 @@ They fix bugs of the original game without changing how it plays.
 - When Link walked into the arch of a spiral staircase, his head showed over the arch until the staircase started. Now he goes behind it at once.
 - When jumping off a ledge into an entrance, Link could get stuck, for example when walking backwards off Spectacle Rock into the cave below. Now he goes in as soon as he lands.
 - When the Magic Mirror sent Link back to the Dark World because there was a wall in the Light World, moving could bring him back one pixel further each time. By repeating the trick during the descent from Death Mountain, you could reach the Dark World before facing Agahnim. Now Link always returns to the exact spot where he used the mirror.
+- When the Magic Mirror sent Link back because there was a wall in the Light World, an entrance he had just blown open with a bomb came back with two right halves. Now it keeps its left half.
 
 **Items and magic**
 - A spin attack done at the same moment could cancel the Bombos, Ether or Quake Medallion, and potions could be interrupted too. Now the effect is always completed.
@@ -169,6 +170,7 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - Entrando nell'arco di una scala a chiocciola, la testa di Link si vedeva sopra l'arco finché non partiva la scala. Ora passa subito dietro.
 - Saltando da una sporgenza dentro un ingresso, Link poteva restare bloccato, per esempio scendendo all'indietro dalla Roccia Belvedere nella grotta di sotto. Ora entra appena atterra.
 - Se lo Specchio Magico rimandava Link nel Mondo delle Tenebre perché nel Mondo della Luce c'era un muro, muovendosi si poteva tornare un pixel più in là ogni volta. Ripetendo il trucco durante la discesa dal Monte Morte, si arrivava nel Mondo delle Tenebre prima di affrontare Agahnim. Ora Link torna sempre nel punto esatto in cui ha usato lo specchio.
+- Quando lo Specchio Magico riportava indietro Link perché nel Mondo della Luce c'era un muro, un ingresso appena aperto con una bomba tornava con due metà destre. Ora conserva la sua metà sinistra.
 
 **Strumenti e magia**
 - Un attacco rotante fatto nello stesso momento poteva annullare il Medaglione della Fiamma, dell'Etere o Sisma, e anche le pozioni potevano interrompersi. Ora l'effetto arriva sempre fino in fondo.
