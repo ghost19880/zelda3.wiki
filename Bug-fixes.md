@@ -8,8 +8,6 @@
 
 Zelda 3 HD has three separate buttons for fixes. You find them in the launcher under **Gameplay > Bug fixes** and in the in-game options menu. They are all off by default. The `zelda3.ini` key is in brackets.
 
-Each entry describes how the original game behaves and then, after "now", how it behaves with the fix on.
-
 ### 1. Miscellaneous minor fixes (`MiscBugFixes`)
 
 They fix bugs of the original game without changing how it plays.
@@ -147,8 +145,6 @@ They add small details and conveniences.
 ## Italiano
 
 Zelda 3 HD ha tre bottoni separati per le correzioni. Si trovano nel launcher in **Gioco > Correzioni** e nel menu delle opzioni del gioco. Sono tutti spenti all'inizio. Fra parentesi c'è la chiave di `zelda3.ini`.
-
-Ogni voce descrive il comportamento del gioco originale e poi, dopo "ora", quello con la correzione accesa.
 
 ### 1. Correzioni minori varie (`MiscBugFixes`)
 
