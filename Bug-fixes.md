@@ -116,7 +116,9 @@ They add small details and conveniences.
 **Enemies and characters**
 - In the Desert of Mystery, only the Geldmen close to Link came out of the sand. Now all those below and to the right of him come out at once, at any distance, so there are many more of them.
 - The Goriyas stopped when Link pushed against a wall. Now they keep copying his moves and only stop for a moment when his sword bounces off a hit.
+- While a boss was dying, Link could go on using the items. Now the item button does nothing until the last explosion is over. With the Lanmolas, the three worms of the Desert Palace, it happens each time one of them dies.
 - In Agahnim's Tower, in the lower left part of a room, there is now only one red soldier, the one with the key.
+- In Ganon's Tower, in the room of Moldorm, the platform with the chest was further away. Now it is larger and closer to the ledge Link reaches it from with the Hookshot.
 - In the Light World cave reached with the Magic Mirror from the ledge outside Turtle Rock there were Goriyas. Now there are Eyegore statues in their place.
 - The talking trees of the Dark World spat out a bomb as soon as Link touched them, and only then could he talk to them. Now you talk to them with the A button: after the first message they push Link back and spit out the bomb, then you can talk to them again. They also move their mouths when Link is near.
 - The Great Fairy's harp chords started again every time. Now they play only the first time.
@@ -255,7 +257,9 @@ Aggiungono piccoli dettagli e comodità.
 **Nemici e personaggi**
 - Nel Deserto del Mistero, uscivano dalla sabbia solo i Gheldman vicini a Link. Ora escono subito tutti quelli in basso a destra di lui, a qualunque distanza, quindi ce ne sono molti di più.
 - I Goriya si fermavano quando Link spingeva contro un muro. Ora continuano a copiare i suoi movimenti e si fermano solo un attimo quando la sua spada rimbalza dopo un colpo.
+- Mentre un boss moriva, Link poteva continuare a usare gli strumenti. Ora il tasto dello strumento non fa niente finché non finisce l'ultima esplosione. Con i Lanmola, i tre vermi del Castello di Sabbia, succede ogni volta che ne muore uno.
 - Nella Torre di Agahnim, nella parte in basso a sinistra di una stanza, ora c'è un solo soldato rosso, quello con la chiave.
+- Nella Torre di Ganon, nella stanza di Moldorm, la piattaforma con il forziere era più lontana. Ora è più grande e più vicina alla sporgenza da cui Link la raggiunge con il Rampino.
 - Nella grotta del Mondo della Luce che si raggiunge con lo Specchio Magico dalla sporgenza fuori dalla Rocca Tartaruga c'erano dei Goriya. Ora al loro posto ci sono statue di Igor.
 - Gli alberi parlanti del Mondo delle Tenebre sputavano una bomba appena Link li toccava, e solo dopo ci si poteva parlare. Ora si parla con loro con il tasto A: dopo il primo messaggio respingono Link e sputano la bomba, poi si può parlare di nuovo. Muovono anche la bocca quando Link è vicino.
 - Gli accordi d'arpa della Fata radiosa ripartivano ogni volta. Ora suonano solo la prima.
