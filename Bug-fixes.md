@@ -139,6 +139,7 @@ They add small details and conveniences.
 
 **Intro and ending**
 - In the opening story, the soldiers had swords. Now they all have the red soldier's spear, whatever their colour.
+- At the start of the game, while Zelda calls Link in his sleep, the room was dark blue. Now it is violet, and the colour fades away as Link wakes up.
 - In the ending scenes, the lines of the captions are now closer together.
 - In the credits, there was a house on the mountains in the background. Now it is gone.
 - In the quest history of the credits and in the captions of the ending of the Palace of the Four Swords, the whole word for "level" was written before the dungeon numbers. Now there is its short form: "L" in Italian and German, "N" in Spanish and "NIV" in French. In English it stays "LEVEL".
@@ -280,6 +281,7 @@ Aggiungono piccoli dettagli e comodità.
 
 **Introduzione e finale**
 - Nel racconto iniziale, i soldati avevano le spade. Ora hanno tutti la lancia del soldato rosso, di qualunque colore siano.
+- All'inizio della partita, mentre Zelda chiama Link nel sonno, la stanza era blu scuro. Ora è viola, e il colore svanisce a poco a poco quando Link si sveglia.
 - Nelle scene del finale, le righe delle scritte ora sono più vicine fra loro.
 - Nei titoli di coda, c'era una casa sulle montagne dello sfondo. Ora non c'è più.
 - Nella storia dell'avventura dei titoli di coda e nelle scritte del finale del Palazzo Quadrispada, davanti al numero dei labirinti c'era scritto "LIVELLO". Ora c'è una "L". Lo stesso vale per le altre lingue: "L" in tedesco, "N" in spagnolo e "NIV" in francese. In inglese resta "LEVEL".
