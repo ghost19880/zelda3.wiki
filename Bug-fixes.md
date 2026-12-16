@@ -49,7 +49,7 @@ They fix bugs of the original game without changing how it plays.
 **Enemies and bosses**
 - The Swamolas in Misery Mire could misbehave because of a bug in the game. Now they work correctly.
 - The sounds of Link being shocked by an enemy and of Giant Moldorm knocking him back were missing. Now both are heard.
-- An item hidden under a rock could stay hooked to the enemy that had grabbed it with the Hookshot. Now it comes off normally.
+- If the Hookshot or the Boomerang hit a tree with an item hidden in it, and Link later dashed into the tree, the item was collected by itself as soon as it came out. Now it drops to the ground and is picked up normally.
 - Hearts, rupees and other items could be collected twice at the same instant. Now they count only once.
 - The fireballs of the red Goriyas, the Lynels and the Zazaks sank halfway into walls. Now they burst as soon as they touch them.
 
@@ -187,7 +187,7 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 **Nemici e boss**
 - I Moldarm della Malapalude potevano comportarsi male per un errore del gioco. Ora funzionano correttamente.
 - Mancavano il suono della scossa presa da un nemico e quello della spinta del Moldorm Gigante. Ora si sentono entrambi.
-- Un oggetto nascosto sotto un sasso poteva restare agganciato al nemico che lo aveva preso con l'Arpione. Ora si stacca normalmente.
+- Colpendo con l'Arpione o il boomerang un albero che nascondeva un oggetto, e poi urtandolo in corsa, l'oggetto veniva raccolto da solo appena usciva. Ora cade a terra e si raccoglie normalmente.
 - Cuori, rupie e altri oggetti potevano essere raccolti due volte nello stesso istante. Ora contano una volta sola.
 - Le palle di fuoco dei Goriya rossi, dei Lynel e degli Zazak entravano per metà nei muri. Ora esplodono appena li toccano.
 
