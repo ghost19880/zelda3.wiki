@@ -6,7 +6,7 @@
 
 ## English
 
-Zelda 3 HD has three separate buttons for fixes. You find them in the launcher under **Gameplay > Bug fixes** and in the in-game options menu. They are all off by default. The `zelda3.ini` key is in brackets.
+Zelda 3 HD has three separate buttons for fixes. You find them in the launcher under **Gameplay > Bug fixes** and in the in-game options menu. They are all off by default. The `zelda3.ini` key is in brackets. Where a fix changes the place Link is in, its button is locked: the game keeps that fix as it is, even if you change it in the launcher, and your choice takes effect as soon as Link leaves.
 
 ### 1. Miscellaneous minor fixes (`MiscBugFixes`)
 
@@ -32,6 +32,7 @@ They fix bugs of the original game without changing how it plays.
 - When jumping off a ledge into an entrance, Link could get stuck, for example when walking backwards off Spectacle Rock into the cave below. Now he goes in as soon as he lands.
 - When the Magic Mirror sent Link back to the Dark World because there was a wall in the Light World, moving could bring him back one pixel further each time. By repeating the trick during the descent from Death Mountain, you could reach the Dark World before facing Agahnim. Now Link always returns to the exact spot where he used the mirror.
 - When the Magic Mirror sent Link back because there was a wall in the Light World, an entrance he had just blown open with a bomb came back with two right halves. Now it keeps its left half.
+- The spin attack did not cut the grass under Link. Now it cuts that too.
 
 **Items and magic**
 - A spin attack done at the same moment could cancel the Bombos, Ether or Quake Medallion, and potions could be interrupted too. Now the effect is always completed.
@@ -46,6 +47,8 @@ They fix bugs of the original game without changing how it plays.
 - The super bomb caused problems when Kiki attacked. Now it is defused in that case.
 - The explosion of the super bomb looked cut in pieces by Link and the enemies, and Link could show over it. Now it is seen whole.
 - When Link jumped off a high ledge with a rock in his hands, the rock vanished: he was left with his arms up and nothing to throw. Now what he carries stays visible and can be thrown.
+- If magic ran out while Link was lifting or carrying something, the Magic Cape stayed on. Now it comes off in that case too.
+- When Link hit Agahnim's magic barrier with the sword, he got a shock even if he was protected by the Magic Cape or the Cane of Byrna. Now the protection works there too.
 
 **Enemies and bosses**
 - The Swamolas in Misery Mire could misbehave because of a bug in the game. Now they work correctly.
@@ -75,6 +78,8 @@ They fix bugs of the original game without changing how it plays.
 - When Ganon's room lit up after the fall, Ganon disappeared for one frame. Now he stays.
 - On the stairs of Ganon's Tower, Link seemed to skip part of the stairs under the balcony. Now he walks all of them.
 - In Misery Mire, the void under the pits and under the floor grating was black. Now it has a dark green pattern that scrolls with the camera. If the "Room below in pits" graphics option is on, the room below is seen instead.
+- Slow text, for example the maidens' messages, could not be sped up. Now it goes faster when you press a button.
+- In Kakariko Village the N on the ground behind the weathervane was missing while the bird was still on it, and it appeared only once the bird was freed. Now it is always there.
 
 **Sounds and saves**
 - When returning to an area, the music could restart by mistake. Now it continues if the track is the same.
@@ -83,6 +88,8 @@ They fix bugs of the original game without changing how it plays.
 - In the digging game, the sound of the dig overlapped with the sound of the prize. Now, when a prize comes out, only its own sound is heard.
 - When saving and quitting during a mosaic effect, for example the shock of a Buzz Blob, the game skipped the choice of the starting point. Now the choice always appears.
 - The death counter also went up with "Save and quit". Now it only counts real deaths.
+- Bombs and Cane of Somaria blocks fell into pits silently. Now a sound is heard.
+- The Great Fairy's harp chords started again every time. Now they play only the first time.
 
 **Ending**
 - In the ending scenes, the title of the lost old man was higher than the others. Now it is at the same height.
@@ -96,18 +103,15 @@ They change how the game behaves. Inside the Palace of the Four Swords they are 
 - Mothula took no damage from the Golden Sword and from the spin attack of the Tempered Sword, and the damage on spikes was wrong. Now every hit does the right damage.
 - The Stalfos that appear out of nowhere, for example in the Eastern Palace, could be defeated with arrows and bombs before they were even seen. Now they can only be hit after they have appeared.
 - On Death Mountain, Link could stand on the sky around the plateaus. Now the sky is a pit, and bombs, pots and rocks fall into it too. If Link falls, he loses half a heart and returns to the last ground he walked on.
+- The item button always used the item, even in front of a sign or a chest. Now it reads the sign or opens the chest. Link can do this as a bunny too.
+- In the Light World cave reached with the Magic Mirror from the ledge outside Turtle Rock there were Goriyas. Now there are Eyegore statues in their place.
 
 ### 3. Various GBA fixes (`GbaMinorFixes`)
 
 They add small details and conveniences.
 
 **Link and items**
-- The spin attack did not cut the grass under Link. Now it cuts that too.
-- The item button always used the item, even in front of a sign or a chest. Now it reads the sign or opens the chest. Link can do this as a bunny too.
-- If magic ran out while Link was lifting or carrying something, the Magic Cape stayed on. Now it comes off in that case too.
-- When Link hit Agahnim's magic barrier with the sword, he got a shock even if he was protected by the Magic Cape or the Cane of Byrna. Now the protection works there too.
 - The super bomb always stayed the same size. Now it swells and shrinks while it follows Link and grows in its last second.
-- Bombs and Cane of Somaria blocks fell into pits silently. Now a sound is heard.
 
 **Dark rooms**
 - The Lantern's light around Link disappeared as soon as one torch was lit. Now it stays until three torches light the room completely, and it comes back as soon as one goes out. With one or two torches the room is only partly lit.
@@ -119,9 +123,7 @@ They add small details and conveniences.
 - While a boss was dying, Link could go on using the items. Now the item button does nothing until the last explosion is over. With the Lanmolas, the three worms of the Desert Palace, it happens each time one of them dies.
 - In Agahnim's Tower, in the lower left part of a room, there is now only one red soldier, the one with the key.
 - In Ganon's Tower, in the room of Moldorm, the platform with the chest was further away. Now it is larger and closer to the ledge Link reaches it from with the Hookshot.
-- In the Light World cave reached with the Magic Mirror from the ledge outside Turtle Rock there were Goriyas. Now there are Eyegore statues in their place.
 - The talking trees of the Dark World spat out a bomb as soon as Link touched them, and only then could he talk to them. Now you talk to them with the A button: after the first message they push Link back and spit out the bomb, then you can talk to them again. They also move their mouths when Link is near.
-- The Great Fairy's harp chords started again every time. Now they play only the first time.
 - The item thrown into the Great Fairy's fountain stayed still. Now it floats up and down beside her.
 
 **World**
@@ -132,7 +134,6 @@ They add small details and conveniences.
 
 **Messages and menus**
 - The maidens' messages scrolled line by line. Now they appear one page at a time: when you press the button, the page is erased from left to right and the next one starts again from the top.
-- Slow text, for example the maidens' messages, could not be sped up. Now it goes faster when you press a button.
 - The item menu closed only with Start. Now it also closes with A and B. In the modern menu, A on the side arrow still changes page.
 - The Continue / Save and quit menu now has its own sounds when it opens and when you go back to the game. Select also confirms the choice, besides opening the menu, and B goes back to the game whatever the choice.
 - The world map could not be closed with B. Now it can. On the improved map zoomed in, holding B makes it scroll faster, while pressing and releasing B without scrolling closes it.
@@ -148,7 +149,7 @@ They add small details and conveniences.
 
 ## Italiano
 
-Zelda 3 HD ha tre bottoni separati per le correzioni. Si trovano nel launcher in **Gioco > Correzioni** e nel menu delle opzioni del gioco. Sono tutti spenti all'inizio. Fra parentesi c'è la chiave di `zelda3.ini`.
+Zelda 3 HD ha tre bottoni separati per le correzioni. Si trovano nel launcher in **Gioco > Correzioni** e nel menu delle opzioni del gioco. Sono tutti spenti all'inizio. Fra parentesi c'è la chiave di `zelda3.ini`. Dove una correzione cambia il posto in cui si trova Link, il suo bottone è bloccato: il gioco la tiene com'è, anche se la cambi dal launcher, e la tua scelta vale appena Link esce.
 
 ### 1. Correzioni minori varie (`MiscBugFixes`)
 
@@ -174,6 +175,7 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - Saltando da una sporgenza dentro un ingresso, Link poteva restare bloccato, per esempio scendendo all'indietro dalla Roccia Belvedere nella grotta di sotto. Ora entra appena atterra.
 - Se lo Specchio Magico rimandava Link nel Mondo delle Tenebre perché nel Mondo della Luce c'era un muro, muovendosi si poteva tornare un pixel più in là ogni volta. Ripetendo il trucco durante la discesa dal Monte Morte, si arrivava nel Mondo delle Tenebre prima di affrontare Agahnim. Ora Link torna sempre nel punto esatto in cui ha usato lo specchio.
 - Quando lo Specchio Magico riportava indietro Link perché nel Mondo della Luce c'era un muro, un ingresso appena aperto con una bomba tornava con due metà destre. Ora conserva la sua metà sinistra.
+- L'attacco rotante non tagliava l'erba sotto Link. Ora taglia anche quella.
 
 **Strumenti e magia**
 - Un attacco rotante fatto nello stesso momento poteva annullare il Medaglione della Fiamma, dell'Etere o Sisma, e anche le pozioni potevano interrompersi. Ora l'effetto arriva sempre fino in fondo.
@@ -188,6 +190,8 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - La super bomba creava problemi quando Kiki attaccava. Ora in quel caso si disinnesca.
 - L'esplosione della super bomba appariva tagliata a pezzi da Link e dai nemici, e Link poteva comparirci sopra. Ora si vede intera.
 - Saltando da una sporgenza alta con un sasso in mano, il sasso spariva: Link restava con le braccia alzate e niente da lanciare. Ora quello che porta resta visibile e si può lanciare.
+- Se la magia finiva mentre Link sollevava o portava qualcosa, il Mantello Magico gli restava addosso. Ora si toglie anche in quel caso.
+- Colpendo con la spada la barriera magica di Agahnim, Link prendeva la scossa anche se era protetto dal Mantello Magico o dal Bastone di Byrna. Ora la protezione vale anche lì.
 
 **Nemici e boss**
 - I Moldarm della Malapalude potevano comportarsi male per un errore del gioco. Ora funzionano correttamente.
@@ -217,6 +221,8 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - Quando la stanza di Ganon si illuminava dopo la caduta, Ganon spariva per un frame. Ora resta.
 - Sulle scale della Torre di Ganon, Link sembrava saltare un pezzo di scale sotto il balcone. Ora le percorre tutte.
 - Nella Malapalude, il vuoto sotto le buche e sotto la grata del pavimento era nero. Ora ha una trama verde scura che scorre con la telecamera. Se è accesa l'opzione grafica "Stanza sotto le buche", al suo posto si vede la stanza di sotto.
+- Il testo lento, per esempio quello delle fanciulle, non si poteva velocizzare. Ora accelera premendo un tasto.
+- Nel Villaggio Calbarico la N per terra dietro la banderuola mancava finché c'era ancora l'uccello, e compariva solo dopo averlo liberato. Ora c'è sempre.
 
 **Suoni e salvataggi**
 - Tornando in un'area, la musica poteva ripartire da capo per errore. Ora continua se il brano è lo stesso.
@@ -225,6 +231,8 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - Nel gioco della pala, il suono dello scavo si sovrapponeva a quello del premio. Ora, quando esce un premio, si sente solo il suo.
 - Salvando e uscendo durante un effetto a mosaico, per esempio la scossa di un Buzz Blob, il gioco saltava la scelta del punto di partenza. Ora la scelta compare sempre.
 - Il contatore delle morti aumentava anche con "Salva ed esci". Ora conta solo le morti vere.
+- Le bombe e i blocchi di Somaria cadevano nelle buche in silenzio. Ora si sente un suono.
+- Gli accordi d'arpa della Fata radiosa ripartivano ogni volta. Ora suonano solo la prima.
 
 **Finale**
 - Nelle scene del finale, il titolo del vecchio perduto era più in alto degli altri. Ora è alla stessa altezza.
@@ -238,18 +246,15 @@ Cambiano il comportamento del gioco. Nel Palazzo Quadrispada sono sempre attive 
 - Tarmantula non subiva danni dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno sulle punte era sbagliato. Ora tutti i colpi fanno il danno giusto.
 - Gli Stalfos che compaiono dal nulla, per esempio nel Palazzo dell'Est, si potevano sconfiggere con frecce e bombe ancora prima di vederli. Ora si possono colpire solo dopo che sono comparsi.
 - Sul Monte Morte, Link poteva stare in piedi sul cielo attorno agli altipiani. Ora il cielo è una buca e ci cadono dentro anche bombe, vasi e rocce. Se cade, Link perde mezzo cuore e torna sull'ultimo terreno su cui ha camminato.
+- Il tasto degli strumenti usava sempre lo strumento, anche davanti a un cartello o a un forziere. Ora legge il cartello o apre il forziere. Così può farlo anche Link trasformato in coniglio.
+- Nella grotta del Mondo della Luce che si raggiunge con lo Specchio Magico dalla sporgenza fuori dalla Rocca Tartaruga c'erano dei Goriya. Ora al loro posto ci sono statue di Igor.
 
 ### 3. Correzioni varie GBA (`GbaMinorFixes`)
 
 Aggiungono piccoli dettagli e comodità.
 
 **Link e strumenti**
-- L'attacco rotante non tagliava l'erba sotto Link. Ora taglia anche quella.
-- Il tasto degli strumenti usava sempre lo strumento, anche davanti a un cartello o a un forziere. Ora legge il cartello o apre il forziere. Così può farlo anche Link trasformato in coniglio.
-- Se la magia finiva mentre Link sollevava o portava qualcosa, il Mantello Magico gli restava addosso. Ora si toglie anche in quel caso.
-- Colpendo con la spada la barriera magica di Agahnim, Link prendeva la scossa anche se era protetto dal Mantello Magico o dal Bastone di Byrna. Ora la protezione vale anche lì.
 - La super bomba aveva sempre la stessa grandezza. Ora si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo.
-- Le bombe e i blocchi di Somaria cadevano nelle buche in silenzio. Ora si sente un suono.
 
 **Stanze buie**
 - La luce della Lanterna attorno a Link spariva appena si accendeva una torcia. Ora resta finché tre torce non illuminano del tutto la stanza, e torna appena una si spegne. Con una o due torce la stanza è illuminata solo in parte.
@@ -261,9 +266,7 @@ Aggiungono piccoli dettagli e comodità.
 - Mentre un boss moriva, Link poteva continuare a usare gli strumenti. Ora il tasto dello strumento non fa niente finché non finisce l'ultima esplosione. Con i Lanmola, i tre vermi del Castello di Sabbia, succede ogni volta che ne muore uno.
 - Nella Torre di Agahnim, nella parte in basso a sinistra di una stanza, ora c'è un solo soldato rosso, quello con la chiave.
 - Nella Torre di Ganon, nella stanza di Moldorm, la piattaforma con il forziere era più lontana. Ora è più grande e più vicina alla sporgenza da cui Link la raggiunge con il Rampino.
-- Nella grotta del Mondo della Luce che si raggiunge con lo Specchio Magico dalla sporgenza fuori dalla Rocca Tartaruga c'erano dei Goriya. Ora al loro posto ci sono statue di Igor.
 - Gli alberi parlanti del Mondo delle Tenebre sputavano una bomba appena Link li toccava, e solo dopo ci si poteva parlare. Ora si parla con loro con il tasto A: dopo il primo messaggio respingono Link e sputano la bomba, poi si può parlare di nuovo. Muovono anche la bocca quando Link è vicino.
-- Gli accordi d'arpa della Fata radiosa ripartivano ogni volta. Ora suonano solo la prima.
 - L'oggetto gettato nella fontana della Fata radiosa restava fermo. Ora galleggia su e giù accanto a lei.
 
 **Mondo**
@@ -274,7 +277,6 @@ Aggiungono piccoli dettagli e comodità.
 
 **Messaggi e menu**
 - I messaggi delle fanciulle scorrevano riga per riga. Ora compaiono una pagina alla volta: premendo il tasto, la pagina si cancella da sinistra a destra e la successiva ricomincia dall'alto.
-- Il testo lento, per esempio quello delle fanciulle, non si poteva velocizzare. Ora accelera premendo un tasto.
 - Il menu degli strumenti si chiudeva solo con Start. Ora si chiude anche con A e B. Nel menu moderno, A sulla freccia laterale continua a cambiare pagina.
 - Il menu Continua / Salva ed esci ora ha suoni propri quando si apre e quando si torna al gioco. Inoltre Select conferma la scelta, oltre ad aprire il menu, e B torna al gioco qualunque sia la scelta.
 - La mappa del mondo non si poteva chiudere con B. Ora si può. Nella mappa migliorata ingrandita, B tenuto premuto la fa scorrere più veloce, mentre premuto e lasciato senza scorrere la chiude.
