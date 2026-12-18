@@ -56,6 +56,8 @@ They fix bugs of the original game without changing how it plays.
 - If the Hookshot or the Boomerang hit a tree with an item hidden in it, and Link later dashed into the tree, the item was collected by itself as soon as it came out. Now it drops to the ground and is picked up normally.
 - Hearts, rupees and other items could be collected twice at the same instant. Now they count only once.
 - The fireballs of the red Goriyas, the Lynels and the Zazaks sank halfway into walls. Now they burst as soon as they touch them.
+- When Ganon puts out the torches, relighting the left one at once with the Lantern left the right one burning forever. Now Ganon puts it out too.
+- After Link bumped into a wall while dashing, touching the flames Ganon leaves on the floor made him jump twice. Now he bounces back as when an enemy hits him.
 
 **Colours**
 - When Link died as a permanent bunny, he had the wrong colours during the death animation. Now they are right.
@@ -98,8 +100,6 @@ They fix bugs of the original game without changing how it plays.
 
 They change how the game behaves. Inside the Palace of the Four Swords they are always on and the button is locked on. As soon as Link comes out, the player's choice is restored.
 
-- Some Ku in Misery Mire never appeared, because they were in shallow water. Now they appear after a short delay.
-- The Cane of Somaria could be used too quickly, creating a block while the old one was still breaking. Now you have to wait for the shards to disappear. If Y is held, the new block comes out as soon as possible (based on Conn's "cane_somaria_fix" patch).
 - Mothula took no damage from the Golden Sword and from the spin attack of the Tempered Sword, and the damage on spikes was wrong. Now every hit does the right damage.
 - The Stalfos that appear out of nowhere, for example in the Eastern Palace, could be defeated with arrows and bombs before they were even seen. Now they can only be hit after they have appeared.
 - On Death Mountain, Link could stand on the sky around the plateaus. Now the sky is a pit, and bombs, pots and rocks fall into it too. If Link falls, he loses half a heart and returns to the last ground he walked on.
@@ -125,12 +125,18 @@ They add small details and conveniences.
 - In Ganon's Tower, in the room of Moldorm, the platform with the chest was further away. Now it is larger and closer to the ledge Link reaches it from with the Hookshot.
 - The talking trees of the Dark World spat out a bomb as soon as Link touched them, and only then could he talk to them. Now you talk to them with the A button: after the first message they push Link back and spit out the bomb, then you can talk to them again. They also move their mouths when Link is near.
 - The item thrown into the Great Fairy's fountain stayed still. Now it floats up and down beside her.
+- When the fairy of the fountain where rupees are thrown let Link carry more bombs or arrows, only the number went up. Now a bomb or an arrow also rises above Link, as when he gets an item.
 
 **World**
 - On the east bank of the river, in the north-west of the Dark World, there is now a small ruined bridge at the spot where the Hookshot is used.
 - In the graveyard, the two posts beside the pegs of the stairway fence blocked Link. Now, walking down, he can jump over them and leave the fence.
 - Once the time was up in the digging game, you had to change screens to play again. Now you only have to drop off the ledge below the field.
 - The music of Kakariko Village was also heard in the nearby areas: the blacksmiths' one, the library's one and the one next to it. Now the Light World music plays there, and the village music starts only in the village.
+- In the Eastern Palace, in the middle of the raised platform where a chest appears, there was a green octagon. Now there is a green cross with small squares.
+- When Link got the gloves, his hands changed colour. Now they keep the colour of his tunic.
+- Items dropped by enemies, keys and stunned or thrown enemies had a ripple around them in water, even while still in the air. Now they have none; the splash when they land stays.
+- In Chris Houlihan's secret room there was a telepathic tile on the wall. Now there is only the wall.
+- In the swamp of the Dark World, Link's steps in the water had a sound of their own. Now they sound as in any shallow water.
 
 **Messages and menus**
 - The maidens' messages scrolled line by line. Now they appear one page at a time: when you press the button, the page is erased from left to right and the next one starts again from the top.
@@ -199,6 +205,8 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - Colpendo con l'Arpione o il boomerang un albero che nascondeva un oggetto, e poi urtandolo in corsa, l'oggetto veniva raccolto da solo appena usciva. Ora cade a terra e si raccoglie normalmente.
 - Cuori, rupie e altri oggetti potevano essere raccolti due volte nello stesso istante. Ora contano una volta sola.
 - Le palle di fuoco dei Goriya rossi, dei Lynel e degli Zazak entravano per metà nei muri. Ora esplodono appena li toccano.
+- Quando Ganon spegne le torce, riaccendere subito quella di sinistra con la Lanterna lasciava accesa per sempre quella di destra. Ora Ganon spegne anche quella.
+- Dopo che Link aveva sbattuto contro un muro correndo, toccare le fiamme che Ganon lascia a terra lo faceva saltare due volte. Ora rimbalza indietro come quando lo colpisce un nemico.
 
 **Colori**
 - Morendo da coniglio permanente, Link aveva i colori sbagliati durante l'animazione della morte. Ora sono quelli giusti.
@@ -241,8 +249,6 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 
 Cambiano il comportamento del gioco. Nel Palazzo Quadrispada sono sempre attive e il bottone è bloccato su attivo. Appena Link esce, torna la scelta del giocatore.
 
-- Alcuni Ku della Malapalude non comparivano mai, perché si trovavano in acqua bassa. Ora compaiono dopo un breve ritardo.
-- Si poteva usare il Bastone di Somaria troppo in fretta e creare un blocco mentre il vecchio si stava ancora rompendo. Ora bisogna aspettare che le schegge spariscano. Se Y resta premuto, il nuovo blocco esce appena possibile (dalla patch "cane_somaria_fix" di Conn).
 - Tarmantula non subiva danni dalla Spada d'Oro e dall'attacco rotante della Spada Temprata, e il danno sulle punte era sbagliato. Ora tutti i colpi fanno il danno giusto.
 - Gli Stalfos che compaiono dal nulla, per esempio nel Palazzo dell'Est, si potevano sconfiggere con frecce e bombe ancora prima di vederli. Ora si possono colpire solo dopo che sono comparsi.
 - Sul Monte Morte, Link poteva stare in piedi sul cielo attorno agli altipiani. Ora il cielo è una buca e ci cadono dentro anche bombe, vasi e rocce. Se cade, Link perde mezzo cuore e torna sull'ultimo terreno su cui ha camminato.
@@ -268,12 +274,18 @@ Aggiungono piccoli dettagli e comodità.
 - Nella Torre di Ganon, nella stanza di Moldorm, la piattaforma con il forziere era più lontana. Ora è più grande e più vicina alla sporgenza da cui Link la raggiunge con il Rampino.
 - Gli alberi parlanti del Mondo delle Tenebre sputavano una bomba appena Link li toccava, e solo dopo ci si poteva parlare. Ora si parla con loro con il tasto A: dopo il primo messaggio respingono Link e sputano la bomba, poi si può parlare di nuovo. Muovono anche la bocca quando Link è vicino.
 - L'oggetto gettato nella fontana della Fata radiosa restava fermo. Ora galleggia su e giù accanto a lei.
+- Quando la fata della fontana in cui si gettano le rupie permetteva a Link di portare più bombe o frecce, aumentava solo il numero. Ora sopra Link sale anche una bomba o una freccia, come quando riceve un oggetto.
 
 **Mondo**
 - Sulla riva est del fiume, nel nord-ovest del Mondo delle Tenebre, ora c'è un piccolo ponte in rovina nel punto in cui si usa l'Arpione.
 - Nel cimitero, i due paletti accanto ai pioli del recinto della scala bloccavano Link. Ora, andando verso il basso, può saltarli e uscire dal recinto.
 - Finito il tempo nel gioco della pala, bisognava cambiare schermata per rigiocare. Ora basta scendere dalla sporgenza sotto il campo.
 - La musica del Villaggio Calbarico si sentiva anche nelle aree vicine: quella dei fabbri, quella della biblioteca e quella accanto. Ora lì c'è la musica del Mondo della Luce, e quella del villaggio parte solo nel villaggio.
+- Nel Palazzo dell'Est, al centro della pedana rialzata su cui compare un forziere, c'era un ottagono verde. Ora c'è una croce verde con dei quadratini.
+- Quando Link otteneva i guanti, le sue mani cambiavano colore. Ora restano del colore della tunica.
+- Gli oggetti lasciati dai nemici, le chiavi e i nemici storditi o lanciati avevano un'increspatura attorno nell'acqua, anche quando erano ancora in aria. Ora non ce l'hanno più; lo spruzzo quando toccano l'acqua resta.
+- Nella stanza segreta di Chris Houlihan c'era una tessera telepatica sul muro. Ora c'è solo il muro.
+- Nella palude del Mondo delle Tenebre, i passi di Link nell'acqua avevano un suono tutto loro. Ora suonano come in qualsiasi acqua bassa.
 
 **Messaggi e menu**
 - I messaggi delle fanciulle scorrevano riga per riga. Ora compaiono una pagina alla volta: premendo il tasto, la pagina si cancella da sinistra a destra e la successiva ricomincia dall'alto.
