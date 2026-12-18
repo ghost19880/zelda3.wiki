@@ -133,7 +133,7 @@ They add small details and conveniences.
 - Once the time was up in the digging game, you had to change screens to play again. Now you only have to drop off the ledge below the field.
 - The music of Kakariko Village was also heard in the nearby areas: the blacksmiths' one, the library's one and the one next to it. Now the Light World music plays there, and the village music starts only in the village.
 - In the Eastern Palace, in the middle of the raised platform where a chest appears, there was a green octagon. Now there is a green cross with small squares.
-- When Link got the gloves, his hands changed colour. Now they keep the colour of his tunic.
+- When Link got the gloves, his hands changed colour. Now they keep their color.
 - Items dropped by enemies, keys and stunned or thrown enemies had a ripple around them in water, even while still in the air. Now they have none; the splash when they land stays.
 - In Chris Houlihan's secret room there was a telepathic tile on the wall. Now there is only the wall.
 - In the swamp of the Dark World, Link's steps in the water had a sound of their own. Now they sound as in any shallow water.
@@ -282,7 +282,7 @@ Aggiungono piccoli dettagli e comodità.
 - Finito il tempo nel gioco della pala, bisognava cambiare schermata per rigiocare. Ora basta scendere dalla sporgenza sotto il campo.
 - La musica del Villaggio Calbarico si sentiva anche nelle aree vicine: quella dei fabbri, quella della biblioteca e quella accanto. Ora lì c'è la musica del Mondo della Luce, e quella del villaggio parte solo nel villaggio.
 - Nel Palazzo dell'Est, al centro della pedana rialzata su cui compare un forziere, c'era un ottagono verde. Ora c'è una croce verde con dei quadratini.
-- Quando Link otteneva i guanti, le sue mani cambiavano colore. Ora restano del colore della tunica.
+- Quando Link otteneva i guanti, le sue mani cambiavano colore. Ora restano del loro colore.
 - Gli oggetti lasciati dai nemici, le chiavi e i nemici storditi o lanciati avevano un'increspatura attorno nell'acqua, anche quando erano ancora in aria. Ora non ce l'hanno più; lo spruzzo quando toccano l'acqua resta.
 - Nella stanza segreta di Chris Houlihan c'era una tessera telepatica sul muro. Ora c'è solo il muro.
 - Nella palude del Mondo delle Tenebre, i passi di Link nell'acqua avevano un suono tutto loro. Ora suonano come in qualsiasi acqua bassa.
