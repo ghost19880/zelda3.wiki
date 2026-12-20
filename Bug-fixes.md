@@ -54,6 +54,7 @@ They fix bugs of the original game without changing how it plays.
 - The Swamolas in Misery Mire could misbehave because of a bug in the game. Now they work correctly.
 - The sounds of Link being shocked by an enemy and of Giant Moldorm knocking him back were missing. Now both are heard.
 - If the Hookshot or the Boomerang hit a tree with an item hidden in it, and Link later dashed into the tree, the item was collected by itself as soon as it came out. Now it drops to the ground and is picked up normally.
+- After the Bombos, Ether or Quake Medallion, the bomb hidden in a tree came out with the wrong picture when Link dashed into the tree. Now it is the usual green bomb.
 - Hearts, rupees and other items could be collected twice at the same instant. Now they count only once.
 - The fireballs of the red Goriyas, the Lynels and the Zazaks sank halfway into walls. Now they burst as soon as they touch them.
 - When Ganon puts out the torches, relighting the left one at once with the Lantern left the right one burning forever. Now Ganon puts it out too.
@@ -112,6 +113,7 @@ They add small details and conveniences.
 
 **Link and items**
 - The super bomb always stayed the same size. Now it swells and shrinks while it follows Link and grows in its last second.
+- After the Bombos, Ether or Quake Medallion, the bomb hidden in a tree came out with the wrong picture when Link dashed into the tree. Now it has the head of the maiden. With these fixes on, this one takes the place of the minor fix that gives the usual green bomb.
 
 **Dark rooms**
 - The Lantern's light around Link disappeared as soon as one torch was lit. Now it stays until three torches light the room completely, and it comes back as soon as one goes out. With one or two torches the room is only partly lit.
@@ -203,6 +205,7 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - I Moldarm della Malapalude potevano comportarsi male per un errore del gioco. Ora funzionano correttamente.
 - Mancavano il suono della scossa presa da un nemico e quello della spinta del Moldorm Gigante. Ora si sentono entrambi.
 - Colpendo con l'Arpione o il boomerang un albero che nascondeva un oggetto, e poi urtandolo in corsa, l'oggetto veniva raccolto da solo appena usciva. Ora cade a terra e si raccoglie normalmente.
+- Dopo il Medaglione della Fiamma, dell'Etere o Sisma, la bomba nascosta in un albero usciva con un disegno sbagliato quando Link ci correva contro. Ora è la solita bomba verde.
 - Cuori, rupie e altri oggetti potevano essere raccolti due volte nello stesso istante. Ora contano una volta sola.
 - Le palle di fuoco dei Goriya rossi, dei Lynel e degli Zazak entravano per metà nei muri. Ora esplodono appena li toccano.
 - Quando Ganon spegne le torce, riaccendere subito quella di sinistra con la Lanterna lasciava accesa per sempre quella di destra. Ora Ganon spegne anche quella.
@@ -261,6 +264,7 @@ Aggiungono piccoli dettagli e comodità.
 
 **Link e strumenti**
 - La super bomba aveva sempre la stessa grandezza. Ora si gonfia e si sgonfia mentre segue Link e cresce nell'ultimo secondo.
+- Dopo il Medaglione della Fiamma, dell'Etere o Sisma, la bomba nascosta in un albero usciva con un disegno sbagliato quando Link ci correva contro. Ora ha la testa della fanciulla. Con queste correzioni attive vale questa al posto di quella delle correzioni minori, che dà la solita bomba verde.
 
 **Stanze buie**
 - La luce della Lanterna attorno a Link spariva appena si accendeva una torcia. Ora resta finché tre torce non illuminano del tutto la stanza, e torna appena una si spegne. Con una o due torce la stanza è illuminata solo in parte.
