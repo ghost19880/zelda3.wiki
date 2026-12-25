@@ -65,6 +65,8 @@ They fix bugs of the original game without changing how it plays.
 - The gloves could lose their colour when the game reloaded the colours of the equipment. Now they keep it.
 - The shield given back by a Pikit could have the wrong colours. Now it has its own.
 - When leaving a Dark World dungeon, the green soldiers of the Light World could turn gold, purple or orange. Now they keep the colours of their world.
+- On entering an area, a soldier could be missing because another enemy took its place while they were loading. Now they are all there.
+- On closing the dungeon map, the room faded in empty and Link and the enemies popped up at the end. Now they fade in with the room.
 - Kholdstare's shell did not fade out completely. Now it disappears entirely.
 - The rings left by Mothula's beam could turn bluish after the beam had hit a wall. Now they keep their colours until they fade away.
 - At the top of Ganon's Tower, one of Agahnim's copies took wrong colours while turning from shadow to Agahnim and back. Now the change has the right colours.
@@ -216,6 +218,8 @@ Correggono errori del gioco originale senza cambiare il modo di giocare.
 - I guanti potevano perdere il loro colore quando il gioco ricaricava i colori dell'equipaggiamento. Ora lo mantengono.
 - Lo scudo restituito da un Pikit poteva avere i colori sbagliati. Ora ha i suoi.
 - Uscendo da un labirinto del Mondo delle Tenebre, i soldati verdi del Mondo della Luce potevano diventare dorati, viola o arancioni. Ora mantengono i colori del loro mondo.
+- Entrando in un'area, poteva mancare un soldato, perché un altro nemico prendeva il suo posto durante il caricamento. Ora ci sono tutti.
+- Chiudendo la mappa del labirinto, la stanza riappariva vuota e Link e i nemici spuntavano di colpo alla fine. Ora riappaiono insieme alla stanza.
 - Il guscio di Augenfrost non si dissolveva del tutto. Ora sparisce fino in fondo.
 - Gli anelli lasciati dal raggio di Tarmantula potevano diventare azzurri dopo che il raggio aveva colpito il muro. Ora mantengono i loro colori finché non svaniscono.
 - In cima alla Torre di Ganon, una delle copie di Agahnim prendeva colori sbagliati mentre si trasformava da ombra ad Agahnim e viceversa. Ora la trasformazione ha i colori giusti.
